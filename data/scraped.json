@@ -1,6 +1,14 @@
 {
   "results": [
     {
+      "title": "UPSSSC BCG Technician Result 2026",
+      "url": "/post/upsssc-bcg-technician-2024",
+      "category": "results",
+      "slug": "upsssc-bcg-technician-2024",
+      "publishedDate": "2026-11-07T12:07:57+05:30",
+      "publishedAt": "2026-11-07T06:37:57.000Z"
+    },
+    {
       "title": "BPSC 71st Mains Result 2026",
       "url": "/post/bpsc-71st-2026",
       "category": "results",
@@ -137,14 +145,6 @@
       "publishedAt": "2026-10-30T12:21:56.000Z"
     },
     {
-      "title": "UPSSSC Stenographer 09/2023 Documents Upload 2026",
-      "url": "/post/upsssc-stenographer-2023",
-      "category": "results",
-      "slug": "upsssc-stenographer-2023",
-      "publishedDate": "2026-10-29T18:02:17+05:30",
-      "publishedAt": "2026-10-29T12:32:17.000Z"
-    },
-    {
       "title": "Railway RRB ALP CEN 01/2025 CBAT Exam City Details 2026",
       "url": "/post/railway-rrb-alp-advt-01-2025",
       "category": "results",
@@ -231,6 +231,14 @@
       "slug": "bihar-bpsc-auditor-2026",
       "publishedDate": "2026-10-29T11:58:49+05:30",
       "publishedAt": "2026-10-29T06:28:49.000Z"
+    },
+    {
+      "title": "UPSSSC Stenographer 09/2023 Documents Upload 2026",
+      "url": "/post/upsssc-stenographer-2023",
+      "category": "results",
+      "slug": "upsssc-stenographer-2023",
+      "publishedDate": "2026-10-29T18:02:17+05:30",
+      "publishedAt": "2026-10-29T12:32:17.000Z"
     },
     {
       "title": "BSSC Field Assistant Mains Online Form 2026",
@@ -3993,14 +4001,6 @@
       "publishedAt": "2026-02-24T18:30:00.000Z"
     },
     {
-      "title": "All India Exam Result UPSC Civil Services Exam 2026, Prelims Exam Result - All India Exam Result",
-      "url": "/post/upsc-civil-services-exam-2026",
-      "category": "results",
-      "slug": "upsc-civil-services-exam-2026",
-      "publishedDate": "5 February 2026",
-      "publishedAt": "2026-02-04T18:30:00.000Z"
-    },
-    {
       "title": "UPSSSC BCG Technician 2024 Result",
       "url": "https://www.sarkariresult.com/upsssc/upsssc-bcg-10exam-2024/",
       "category": "results",
@@ -4013,7 +4013,7 @@
       "url": "https://doc.sarkariresults.org.in/Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
       "category": "results",
       "slug": "Datesheet_ClassX%20_XII_2027_Main_06112026.pdf",
-      "publishedDate": "",
+      "publishedDate": "7 November 2026",
       "publishedAt": "2026-11-07T04:32:38.649Z"
     },
     {
@@ -5515,6 +5515,14 @@
       "publishedAt": "2026-11-05T18:30:00.000Z"
     },
     {
+      "title": "UPESSC Assistant Professor Exam City / Admit Card 2026",
+      "url": "https://www.sarkariresult.com/2026/upessc-assistant-professor-04-2026/",
+      "category": "admitCards",
+      "slug": "upessc-assistant-professor-04-2026",
+      "publishedDate": "10 September 2026",
+      "publishedAt": "2026-09-09T18:30:00.000Z"
+    },
+    {
       "title": "Railway RRB ALP CEN 01/2026 Admit Card",
       "url": "https://www.sarkariresult.com/railway/rrb-alp-cen-01-2026/",
       "category": "admitCards",
@@ -5557,20 +5565,92 @@
       "publishedAt": "2026-10-29T14:41:25.000Z"
     },
     {
+      "title": "RRB NTPC 10+2 UG Level 07/2026 Online Form 2026",
+      "url": "/post/rrb-ntpc-102-ug-level-07-2026",
+      "category": "latestJobs",
+      "slug": "rrb-ntpc-102-ug-level-07-2026",
+      "publishedDate": "2026-11-07T13:00:41+05:30",
+      "publishedAt": "2026-11-07T07:30:41.000Z"
+    },
+    {
+      "title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
+      "url": "/post/upessc-up-tgt-online-form-2026",
+      "category": "latestJobs",
+      "slug": "upessc-up-tgt-online-form-2026",
+      "publishedDate": "2026-11-07T13:00:37+05:30",
+      "publishedAt": "2026-11-07T07:30:37.000Z"
+    },
+    {
+      "title": "UPPSC RO / ARO Online Form 2026",
+      "url": "/post/uppsc-ro-aro-online-form-2026",
+      "category": "latestJobs",
+      "slug": "uppsc-ro-aro-online-form-2026",
+      "publishedDate": "2026-11-07T13:00:33+05:30",
+      "publishedAt": "2026-11-07T07:30:33.000Z"
+    },
+    {
+      "title": "Railway RRB Station Master Online Form 2026 (1265 Posts)",
+      "url": "/post/railway-rrb-station-master-2026",
+      "category": "latestJobs",
+      "slug": "railway-rrb-station-master-2026",
+      "publishedDate": "2026-11-07T13:00:29+05:30",
+      "publishedAt": "2026-11-07T07:30:29.000Z"
+    },
+    {
+      "title": "Railway RRB Ministerial & Isolated Online Form 2026",
+      "url": "/post/railway-rrb-ministerial-isolated-2026",
+      "category": "latestJobs",
+      "slug": "railway-rrb-ministerial-isolated-2026",
+      "publishedDate": "2026-11-07T13:00:25+05:30",
+      "publishedAt": "2026-11-07T07:30:25.000Z"
+    },
+    {
+      "title": "Indian Bank Apprentice Online Form 2026",
+      "url": "/post/indian-bank-apprentice-2026",
+      "category": "latestJobs",
+      "slug": "indian-bank-apprentice-2026",
+      "publishedDate": "2026-11-07T12:59:43+05:30",
+      "publishedAt": "2026-11-07T07:29:43.000Z"
+    },
+    {
+      "title": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Online Form 2026",
+      "url": "/post/bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
+      "category": "latestJobs",
+      "slug": "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
+      "publishedDate": "2026-11-07T12:50:09+05:30",
+      "publishedAt": "2026-11-07T07:20:09.000Z"
+    },
+    {
+      "title": "Bihar Vidhan Sabha Office Attendant Online Form 2026",
+      "url": "/post/bihar-vidhan-sabha-office-attendant-2026",
+      "category": "latestJobs",
+      "slug": "bihar-vidhan-sabha-office-attendant-2026",
+      "publishedDate": "2026-11-07T12:48:12+05:30",
+      "publishedAt": "2026-11-07T07:18:12.000Z"
+    },
+    {
+      "title": "Railway RRC NR Apprentice Online Form 2026 (4651 Posts)",
+      "url": "/post/railway-rrc-nr-apprentice-2026",
+      "category": "latestJobs",
+      "slug": "railway-rrc-nr-apprentice-2026",
+      "publishedDate": "2026-11-07T12:44:40+05:30",
+      "publishedAt": "2026-11-07T07:14:40.000Z"
+    },
+    {
+      "title": "UPESSC UP Primary Teacher PRT Re-Open Online Form 2026 (For NIOS/ DELED)",
+      "url": "/post/upessc-prt-assistant-teacher-2026",
+      "category": "latestJobs",
+      "slug": "upessc-prt-assistant-teacher-2026",
+      "publishedDate": "2026-11-07T11:33:33+05:30",
+      "publishedAt": "2026-11-07T06:03:33.000Z"
+    },
+    {
       "title": "RRB NTPC Graduate Level 06/2026 Online Form 2026 (3548 Posts) – Extended",
       "url": "/post/rrb-ntpc-graduate-level-06-2026",
       "category": "latestJobs",
       "slug": "rrb-ntpc-graduate-level-06-2026",
-      "publishedDate": "2026-11-06T20:21:01+05:30",
-      "publishedAt": "2026-11-06T14:51:01.000Z"
-    },
-    {
-      "title": "UPSSSC Regional Youth Welfare Officer Online Form 2026 – Last Date",
-      "url": "/post/upsssc-regional-youth-welfare-officer-2026",
-      "category": "latestJobs",
-      "slug": "upsssc-regional-youth-welfare-officer-2026",
-      "publishedDate": "2026-11-06T17:42:12+05:30",
-      "publishedAt": "2026-11-06T12:12:12.000Z"
+      "publishedDate": "2026-11-07T10:21:09+05:30",
+      "publishedAt": "2026-11-07T04:51:09.000Z"
     },
     {
       "title": "DSSSB MTS & JE Online Form 2026",
@@ -5579,46 +5659,6 @@
       "slug": "dsssb-mts-je-2026",
       "publishedDate": "2026-11-06T17:42:09+05:30",
       "publishedAt": "2026-11-06T12:12:09.000Z"
-    },
-    {
-      "title": "RRB NTPC 10+2 UG Level 07/2026 Online Form 2026",
-      "url": "/post/rrb-ntpc-102-ug-level-07-2026",
-      "category": "latestJobs",
-      "slug": "rrb-ntpc-102-ug-level-07-2026",
-      "publishedDate": "2026-11-06T17:42:05+05:30",
-      "publishedAt": "2026-11-06T12:12:05.000Z"
-    },
-    {
-      "title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
-      "url": "/post/upessc-up-tgt-online-form-2026",
-      "category": "latestJobs",
-      "slug": "upessc-up-tgt-online-form-2026",
-      "publishedDate": "2026-11-06T17:42:01+05:30",
-      "publishedAt": "2026-11-06T12:12:01.000Z"
-    },
-    {
-      "title": "UPPSC RO / ARO Online Form 2026",
-      "url": "/post/uppsc-ro-aro-online-form-2026",
-      "category": "latestJobs",
-      "slug": "uppsc-ro-aro-online-form-2026",
-      "publishedDate": "2026-11-06T17:41:57+05:30",
-      "publishedAt": "2026-11-06T12:11:57.000Z"
-    },
-    {
-      "title": "Railway RRB Station Master Online Form 2026 (1265 Posts)",
-      "url": "/post/railway-rrb-station-master-2026",
-      "category": "latestJobs",
-      "slug": "railway-rrb-station-master-2026",
-      "publishedDate": "2026-11-06T17:41:53+05:30",
-      "publishedAt": "2026-11-06T12:11:53.000Z"
-    },
-    {
-      "title": "Railway RRB Ministerial & Isolated Online Form 2026",
-      "url": "/post/railway-rrb-ministerial-isolated-2026",
-      "category": "latestJobs",
-      "slug": "railway-rrb-ministerial-isolated-2026",
-      "publishedDate": "2026-11-06T17:41:50+05:30",
-      "publishedAt": "2026-11-06T12:11:50.000Z"
     },
     {
       "title": "UKPSC Lower PCS Online Form 2026",
@@ -5661,14 +5701,6 @@
       "publishedAt": "2026-11-05T12:19:36.000Z"
     },
     {
-      "title": "UPESSC PRT Assistant Teacher Correction Form 2026",
-      "url": "/post/upessc-prt-assistant-teacher-2026",
-      "category": "latestJobs",
-      "slug": "upessc-prt-assistant-teacher-2026",
-      "publishedDate": "2026-11-05T14:41:56+05:30",
-      "publishedAt": "2026-11-05T09:11:56.000Z"
-    },
-    {
       "title": "UPPSC Various Post Online Form 2026",
       "url": "/post/uppsc-various-post-2026",
       "category": "latestJobs",
@@ -5683,30 +5715,6 @@
       "slug": "railway-rrc-cr-apprentice-nov-2026",
       "publishedDate": "2026-11-04T16:10:56+05:30",
       "publishedAt": "2026-11-04T10:40:56.000Z"
-    },
-    {
-      "title": "Indian Bank Apprentice Online Form 2026",
-      "url": "/post/indian-bank-apprentice-2026",
-      "category": "latestJobs",
-      "slug": "indian-bank-apprentice-2026",
-      "publishedDate": "2026-11-04T14:09:53+05:30",
-      "publishedAt": "2026-11-04T08:39:53.000Z"
-    },
-    {
-      "title": "Bihar Vidhan Sabha Office Attendant Online Form 2026",
-      "url": "/post/bihar-vidhan-sabha-office-attendant-2026",
-      "category": "latestJobs",
-      "slug": "bihar-vidhan-sabha-office-attendant-2026",
-      "publishedDate": "2026-11-04T12:49:52+05:30",
-      "publishedAt": "2026-11-04T07:19:52.000Z"
-    },
-    {
-      "title": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Online Form 2026",
-      "url": "/post/bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
-      "category": "latestJobs",
-      "slug": "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
-      "publishedDate": "2026-11-04T12:15:13+05:30",
-      "publishedAt": "2026-11-04T06:45:13.000Z"
     },
     {
       "title": "Semi Conductor SCL Various Post Online Form 2026",
@@ -5981,44 +5989,92 @@
       "publishedAt": "2026-10-24T08:39:49.000Z"
     },
     {
-      "title": "Rajasthan Safai Karamchari Online Form 2026 (24752 Posts) Last Date",
+      "title": "UPSSSC Junior Engineer JE Mechanical Online Form 2026",
+      "url": "/post/upsssc-junior-engineer-je-mechanical-2026",
+      "category": "latestJobs",
+      "slug": "upsssc-junior-engineer-je-mechanical-2026",
+      "publishedDate": "2026-11-03T14:57:21+05:30",
+      "publishedAt": "2026-11-03T09:27:21.000Z"
+    },
+    {
+      "title": "Supreme Court SCI Court Assistant Online Form 2026",
+      "url": "/post/supreme-court-sci-court-assistant-2026",
+      "category": "latestJobs",
+      "slug": "supreme-court-sci-court-assistant-2026",
+      "publishedDate": "2026-11-03T14:55:03+05:30",
+      "publishedAt": "2026-11-03T09:25:03.000Z"
+    },
+    {
+      "title": "PGCIL Engineer Trainee Online Form 2026",
+      "url": "/post/pgcil-engineer-trainee-2026",
+      "category": "latestJobs",
+      "slug": "pgcil-engineer-trainee-2026",
+      "publishedDate": "2026-11-03T14:53:12+05:30",
+      "publishedAt": "2026-11-03T09:23:12.000Z"
+    },
+    {
+      "title": "ONGC Apprentice Online Form 2026 (3047 Posts)",
+      "url": "/post/ongc-apprentice-2026",
+      "category": "latestJobs",
+      "slug": "ongc-apprentice-2026",
+      "publishedDate": "2026-11-02T18:11:07+05:30",
+      "publishedAt": "2026-11-02T12:41:07.000Z"
+    },
+    {
+      "title": "AFCAT 01/2027 Online Form",
+      "url": "/post/afcat-01-2027",
+      "category": "latestJobs",
+      "slug": "afcat-01-2027",
+      "publishedDate": "2026-11-02T16:42:16+05:30",
+      "publishedAt": "2026-11-02T11:12:16.000Z"
+    },
+    {
+      "title": "Bihar BCECE Sr. Resident/ Tutor Phase 3 Online Form 2026",
+      "url": "/post/bihar-bcece-sr-resident-tutor-phase-3-2026",
+      "category": "latestJobs",
+      "slug": "bihar-bcece-sr-resident-tutor-phase-3-2026",
+      "publishedDate": "2026-10-31T13:37:04+05:30",
+      "publishedAt": "2026-10-31T08:07:04.000Z"
+    },
+    {
+      "title": "Armed Forces AFMS SSC Medical Officer Online Form 2026",
+      "url": "/post/armed-forces-afms-ssc-medical-officer-2026",
+      "category": "latestJobs",
+      "slug": "armed-forces-afms-ssc-medical-officer-2026",
+      "publishedDate": "2026-10-31T12:07:43+05:30",
+      "publishedAt": "2026-10-31T06:37:43.000Z"
+    },
+    {
+      "title": "UPESSC UP Principal Inter Level Online Form 2026 (1475 Posts)",
+      "url": "/post/upessc-up-principal-inter-level-2026",
+      "category": "latestJobs",
+      "slug": "upessc-up-principal-inter-level-2026",
+      "publishedDate": "2026-10-29T12:01:12+05:30",
+      "publishedAt": "2026-10-29T06:31:12.000Z"
+    },
+    {
+      "title": "UPESSC UP Headmaster Online Form 2026 (1172 Posts)",
+      "url": "/post/upessc-up-headmaster-2026",
+      "category": "latestJobs",
+      "slug": "upessc-up-headmaster-2026",
+      "publishedDate": "2026-10-29T12:01:08+05:30",
+      "publishedAt": "2026-10-29T06:31:08.000Z"
+    },
+    {
+      "title": "UPSSSC Inter Level Online Form 2026 (1784 Posts)",
+      "url": "/post/upsssc-inter-level-2026",
+      "category": "latestJobs",
+      "slug": "upsssc-inter-level-2026",
+      "publishedDate": "2026-10-29T12:00:54+05:30",
+      "publishedAt": "2026-10-29T06:30:54.000Z"
+    },
+    {
+      "title": "Rajasthan Safai Karamchari Correction Form 2026",
       "url": "/post/rajasthan-safai-karamchari-2026",
       "category": "latestJobs",
       "slug": "rajasthan-safai-karamchari-2026",
       "publishedDate": "2026-10-29T11:53:49+05:30",
       "publishedAt": "2026-10-29T06:23:49.000Z"
-    },
-    {
-      "title": "Supreme Court SCI Junior Court Assistant Online Form 2026 – Last Date",
-      "url": "/post/supreme-court-sci-junior-court-assistant-2026",
-      "category": "latestJobs",
-      "slug": "supreme-court-sci-junior-court-assistant-2026",
-      "publishedDate": "2026-10-28T11:02:55+05:30",
-      "publishedAt": "2026-10-28T05:32:55.000Z"
-    },
-    {
-      "title": "NICL Administrative Officers AO Online Form 2026 – Last Date",
-      "url": "/post/nicl-administrative-officers-ao-2026",
-      "category": "latestJobs",
-      "slug": "nicl-administrative-officers-ao-2026",
-      "publishedDate": "2026-10-28T11:02:37+05:30",
-      "publishedAt": "2026-10-28T05:32:37.000Z"
-    },
-    {
-      "title": "HPSC Food Safety Officer (FSO) Online Form 2026 – Last Date",
-      "url": "/post/hpsc-food-safety-officer-fso-2026",
-      "category": "latestJobs",
-      "slug": "hpsc-food-safety-officer-fso-2026",
-      "publishedDate": "2026-10-28T11:02:27+05:30",
-      "publishedAt": "2026-10-28T05:32:27.000Z"
-    },
-    {
-      "title": "Assam Rifles Technical/ Tradesman Online Form 2026 – Last Date",
-      "url": "/post/assam-rifles-technical-tradesman-2026",
-      "category": "latestJobs",
-      "slug": "assam-rifles-technical-tradesman-2026",
-      "publishedDate": "2026-10-28T11:02:17+05:30",
-      "publishedAt": "2026-10-28T05:32:17.000Z"
     },
     {
       "title": "ISRO URSC Various Post Online Form 2026",
@@ -6045,36 +6101,12 @@
       "publishedAt": "2026-10-24T07:06:04.000Z"
     },
     {
-      "title": "UPESSC UP Principal Inter Level Online Form 2026 (1475 Posts)",
-      "url": "/post/upessc-up-principal-inter-level-2026",
-      "category": "latestJobs",
-      "slug": "upessc-up-principal-inter-level-2026",
-      "publishedDate": "2026-10-29T12:01:12+05:30",
-      "publishedAt": "2026-10-29T06:31:12.000Z"
-    },
-    {
-      "title": "UPESSC UP Headmaster Online Form 2026 (1172 Posts)",
-      "url": "/post/upessc-up-headmaster-2026",
-      "category": "latestJobs",
-      "slug": "upessc-up-headmaster-2026",
-      "publishedDate": "2026-10-29T12:01:08+05:30",
-      "publishedAt": "2026-10-29T06:31:08.000Z"
-    },
-    {
       "title": "Railway RRC NWR Apprentice Online Form 2026 ( 2008 Posts)",
       "url": "/post/railway-rrc-nwr-apprentice-2026",
       "category": "latestJobs",
       "slug": "railway-rrc-nwr-apprentice-2026",
       "publishedDate": "2026-10-23T10:18:40+05:30",
       "publishedAt": "2026-10-23T04:48:40.000Z"
-    },
-    {
-      "title": "Railway RRB Isolated Categories Online Form 2026",
-      "url": "/post/railway-rrb-isolated-categories-2026",
-      "category": "latestJobs",
-      "slug": "railway-rrb-isolated-categories-2026",
-      "publishedDate": "2026-11-06T17:41:50+05:30",
-      "publishedAt": "2026-11-06T12:11:50.000Z"
     },
     {
       "title": "BHEL Artisan Various Trade Online Form 2026",
@@ -6101,36 +6133,12 @@
       "publishedAt": "2026-10-20T08:19:18.000Z"
     },
     {
-      "title": "UPSSSC Inter Level Online Form 2026 (1784 Posts)",
-      "url": "/post/upsssc-inter-level-2026",
-      "category": "latestJobs",
-      "slug": "upsssc-inter-level-2026",
-      "publishedDate": "2026-10-29T12:00:54+05:30",
-      "publishedAt": "2026-10-29T06:30:54.000Z"
-    },
-    {
-      "title": "MP Police Constable Driver Online Form 2026",
-      "url": "/post/mpesb-mp-police-constable-driver-2026",
-      "category": "latestJobs",
-      "slug": "mpesb-mp-police-constable-driver-2026",
-      "publishedDate": "2026-10-29T14:38:50+05:30",
-      "publishedAt": "2026-10-29T09:08:50.000Z"
-    },
-    {
       "title": "CWC Assistant Manager & Junior Executive Online Form 2026",
       "url": "/post/cwc-assistant-manager-junior-executive-2026",
       "category": "latestJobs",
       "slug": "cwc-assistant-manager-junior-executive-2026",
       "publishedDate": "2026-10-17T12:55:35+05:30",
       "publishedAt": "2026-10-17T07:25:35.000Z"
-    },
-    {
-      "title": "South Indian Bank Junior Officer Online Form 2026",
-      "url": "/post/south-indian-bank-sib-junior-officer-2026",
-      "category": "latestJobs",
-      "slug": "south-indian-bank-sib-junior-officer-2026",
-      "publishedDate": "2026-10-17T11:59:08+05:30",
-      "publishedAt": "2026-10-17T06:29:08.000Z"
     },
     {
       "title": "Supreme Court Junior Court Attendant Online Form 2026",
@@ -6149,38 +6157,6 @@
       "publishedAt": "2026-10-14T08:36:28.000Z"
     },
     {
-      "title": "UPSSSC Sports Directorate Online Form 2026",
-      "url": "/post/upsssc-sports-directorate-2026",
-      "category": "latestJobs",
-      "slug": "upsssc-sports-directorate-2026",
-      "publishedDate": "2026-11-04T17:35:27+05:30",
-      "publishedAt": "2026-11-04T12:05:27.000Z"
-    },
-    {
-      "title": "UCO Bank Apprentice Online Form 2026",
-      "url": "/post/uco-bank-apprentice-2026",
-      "category": "latestJobs",
-      "slug": "uco-bank-apprentice-2026",
-      "publishedDate": "2026-10-29T14:38:31+05:30",
-      "publishedAt": "2026-10-29T09:08:31.000Z"
-    },
-    {
-      "title": "Supreme Court SCI Court Assistant Online Form 2026",
-      "url": "/post/supreme-court-sci-court-assistant-2026",
-      "category": "latestJobs",
-      "slug": "supreme-court-sci-court-assistant-2026",
-      "publishedDate": "2026-11-03T14:55:03+05:30",
-      "publishedAt": "2026-11-03T09:25:03.000Z"
-    },
-    {
-      "title": "MPESB Group 3 Sub Engineer & Other Post Online Form 2026 – Re-Open",
-      "url": "/post/mpesb-group-3-sub-engineer-other-post-2026",
-      "category": "latestJobs",
-      "slug": "mpesb-group-3-sub-engineer-other-post-2026",
-      "publishedDate": "2026-10-13T19:11:48+05:30",
-      "publishedAt": "2026-10-13T13:41:48.000Z"
-    },
-    {
       "title": "DSSSB Sweeper & Chowkidar Online Form 2026",
       "url": "/post/dsssb-sweeper-chowkidar-2026",
       "category": "latestJobs",
@@ -6189,52 +6165,12 @@
       "publishedAt": "2026-10-13T09:13:59.000Z"
     },
     {
-      "title": "UPSSSC Junior Engineer JE Mechanical Online Form 2026",
-      "url": "/post/upsssc-junior-engineer-je-mechanical-2026",
-      "category": "latestJobs",
-      "slug": "upsssc-junior-engineer-je-mechanical-2026",
-      "publishedDate": "2026-11-03T14:57:21+05:30",
-      "publishedAt": "2026-11-03T09:27:21.000Z"
-    },
-    {
-      "title": "MP High Court Stenographer Gr-II, III & AG Gr-III Online Form 2026",
-      "url": "/post/stenographer-gr-ii-iii-ag-gr-iii-2026",
-      "category": "latestJobs",
-      "slug": "stenographer-gr-ii-iii-ag-gr-iii-2026",
-      "publishedDate": "2026-10-06T18:32:08+05:30",
-      "publishedAt": "2026-10-06T13:02:08.000Z"
-    },
-    {
-      "title": "DSSSB Delhi District Court Various Post Online Form 2026",
-      "url": "/post/dsssb-delhi-district-court-various-post-2026",
-      "category": "latestJobs",
-      "slug": "dsssb-delhi-district-court-various-post-2026",
-      "publishedDate": "2026-11-04T17:35:17+05:30",
-      "publishedAt": "2026-11-04T12:05:17.000Z"
-    },
-    {
       "title": "IBPS RRB XV 15th Scale-I, II, III Correction Form 2026",
       "url": "/post/ibps-rrb-15th-2026",
       "category": "latestJobs",
       "slug": "ibps-rrb-15th-2026",
       "publishedDate": "2026-10-06T17:40:49+05:30",
       "publishedAt": "2026-10-06T12:10:49.000Z"
-    },
-    {
-      "title": "IOCL Apprentice Online Form 2026",
-      "url": "/post/iocl-apprentice-2026",
-      "category": "latestJobs",
-      "slug": "iocl-apprentice-2026",
-      "publishedDate": "2026-11-04T17:34:56+05:30",
-      "publishedAt": "2026-11-04T12:04:56.000Z"
-    },
-    {
-      "title": "Indian Army TGC 145 Online Form 2026",
-      "url": "/post/indian-army-tgc-145-2026",
-      "category": "latestJobs",
-      "slug": "indian-army-tgc-145-2026",
-      "publishedDate": "2026-10-29T14:38:41+05:30",
-      "publishedAt": "2026-10-29T09:08:41.000Z"
     },
     {
       "title": "ITBP Head Constable (Education & Stress Counsellor) Online Form 2026",
@@ -6629,44 +6565,156 @@
       "publishedAt": "2025-02-24T05:07:24.000Z"
     },
     {
+      "title": "NTPC Assistant Executive Online Form 2025",
+      "url": "/post/ntpc-assistant-executive-recruitment-2025",
+      "category": "latestJobs",
+      "slug": "ntpc-assistant-executive-recruitment-2025",
+      "publishedDate": "17 February 2025",
+      "publishedAt": "2025-02-17T08:32:14.000Z"
+    },
+    {
+      "title": "UP Scholarship Application Status 2025",
+      "url": "/post/up-scholarship-application-status-2025",
+      "category": "latestJobs",
+      "slug": "up-scholarship-application-status-2025",
+      "publishedDate": "2025-02-11T17:49:20+05:30",
+      "publishedAt": "2025-02-11T12:19:20.000Z"
+    },
+    {
+      "title": "UP Aganwadi Bharti Online Form 2025 (Updated)",
+      "url": "/post/up-aganwadi-bharti-online-form-2025-updated",
+      "category": "latestJobs",
+      "slug": "up-aganwadi-bharti-online-form-2025-updated",
+      "publishedDate": "2025-02-08T13:30:57+05:30",
+      "publishedAt": "2025-02-08T08:00:57.000Z"
+    },
+    {
+      "title": "UPSSSC Regional Youth Welfare Officer Online Form 2026 – Last Date",
+      "url": "/post/upsssc-regional-youth-welfare-officer-2026",
+      "category": "latestJobs",
+      "slug": "upsssc-regional-youth-welfare-officer-2026",
+      "publishedDate": "2026-11-06T17:42:12+05:30",
+      "publishedAt": "2026-11-06T12:12:12.000Z"
+    },
+    {
+      "title": "Supreme Court SCI Junior Court Assistant Online Form 2026 – Last Date",
+      "url": "/post/supreme-court-sci-junior-court-assistant-2026",
+      "category": "latestJobs",
+      "slug": "supreme-court-sci-junior-court-assistant-2026",
+      "publishedDate": "2026-10-28T11:02:55+05:30",
+      "publishedAt": "2026-10-28T05:32:55.000Z"
+    },
+    {
+      "title": "NICL Administrative Officers AO Online Form 2026 – Last Date",
+      "url": "/post/nicl-administrative-officers-ao-2026",
+      "category": "latestJobs",
+      "slug": "nicl-administrative-officers-ao-2026",
+      "publishedDate": "2026-10-28T11:02:37+05:30",
+      "publishedAt": "2026-10-28T05:32:37.000Z"
+    },
+    {
+      "title": "HPSC Food Safety Officer (FSO) Online Form 2026 – Last Date",
+      "url": "/post/hpsc-food-safety-officer-fso-2026",
+      "category": "latestJobs",
+      "slug": "hpsc-food-safety-officer-fso-2026",
+      "publishedDate": "2026-10-28T11:02:27+05:30",
+      "publishedAt": "2026-10-28T05:32:27.000Z"
+    },
+    {
+      "title": "Assam Rifles Technical/ Tradesman Online Form 2026 – Last Date",
+      "url": "/post/assam-rifles-technical-tradesman-2026",
+      "category": "latestJobs",
+      "slug": "assam-rifles-technical-tradesman-2026",
+      "publishedDate": "2026-10-28T11:02:17+05:30",
+      "publishedAt": "2026-10-28T05:32:17.000Z"
+    },
+    {
+      "title": "Railway RRB Isolated Categories Online Form 2026",
+      "url": "/post/railway-rrb-isolated-categories-2026",
+      "category": "latestJobs",
+      "slug": "railway-rrb-isolated-categories-2026",
+      "publishedDate": "2026-11-06T17:41:50+05:30",
+      "publishedAt": "2026-11-06T12:11:50.000Z"
+    },
+    {
+      "title": "MP Police Constable Driver Online Form 2026",
+      "url": "/post/mpesb-mp-police-constable-driver-2026",
+      "category": "latestJobs",
+      "slug": "mpesb-mp-police-constable-driver-2026",
+      "publishedDate": "2026-10-29T14:38:50+05:30",
+      "publishedAt": "2026-10-29T09:08:50.000Z"
+    },
+    {
+      "title": "South Indian Bank Junior Officer Online Form 2026",
+      "url": "/post/south-indian-bank-sib-junior-officer-2026",
+      "category": "latestJobs",
+      "slug": "south-indian-bank-sib-junior-officer-2026",
+      "publishedDate": "2026-10-17T11:59:08+05:30",
+      "publishedAt": "2026-10-17T06:29:08.000Z"
+    },
+    {
+      "title": "UPSSSC Sports Directorate Online Form 2026",
+      "url": "/post/upsssc-sports-directorate-2026",
+      "category": "latestJobs",
+      "slug": "upsssc-sports-directorate-2026",
+      "publishedDate": "2026-11-04T17:35:27+05:30",
+      "publishedAt": "2026-11-04T12:05:27.000Z"
+    },
+    {
+      "title": "UCO Bank Apprentice Online Form 2026",
+      "url": "/post/uco-bank-apprentice-2026",
+      "category": "latestJobs",
+      "slug": "uco-bank-apprentice-2026",
+      "publishedDate": "2026-10-29T14:38:31+05:30",
+      "publishedAt": "2026-10-29T09:08:31.000Z"
+    },
+    {
+      "title": "MPESB Group 3 Sub Engineer & Other Post Online Form 2026 – Re-Open",
+      "url": "/post/mpesb-group-3-sub-engineer-other-post-2026",
+      "category": "latestJobs",
+      "slug": "mpesb-group-3-sub-engineer-other-post-2026",
+      "publishedDate": "2026-10-13T19:11:48+05:30",
+      "publishedAt": "2026-10-13T13:41:48.000Z"
+    },
+    {
+      "title": "MP High Court Stenographer Gr-II, III & AG Gr-III Online Form 2026",
+      "url": "/post/stenographer-gr-ii-iii-ag-gr-iii-2026",
+      "category": "latestJobs",
+      "slug": "stenographer-gr-ii-iii-ag-gr-iii-2026",
+      "publishedDate": "2026-10-06T18:32:08+05:30",
+      "publishedAt": "2026-10-06T13:02:08.000Z"
+    },
+    {
+      "title": "DSSSB Delhi District Court Various Post Online Form 2026",
+      "url": "/post/dsssb-delhi-district-court-various-post-2026",
+      "category": "latestJobs",
+      "slug": "dsssb-delhi-district-court-various-post-2026",
+      "publishedDate": "2026-11-04T17:35:17+05:30",
+      "publishedAt": "2026-11-04T12:05:17.000Z"
+    },
+    {
+      "title": "IOCL Apprentice Online Form 2026",
+      "url": "/post/iocl-apprentice-2026",
+      "category": "latestJobs",
+      "slug": "iocl-apprentice-2026",
+      "publishedDate": "2026-11-04T17:34:56+05:30",
+      "publishedAt": "2026-11-04T12:04:56.000Z"
+    },
+    {
+      "title": "Indian Army TGC 145 Online Form 2026",
+      "url": "/post/indian-army-tgc-145-2026",
+      "category": "latestJobs",
+      "slug": "indian-army-tgc-145-2026",
+      "publishedDate": "2026-10-29T14:38:41+05:30",
+      "publishedAt": "2026-10-29T09:08:41.000Z"
+    },
+    {
       "title": "UPSC Geo-Scientist Exam Date 2027",
       "url": "/post/upsc-geo-scientist-2027",
       "category": "latestJobs",
       "slug": "upsc-geo-scientist-2027",
       "publishedDate": "2026-10-27T15:16:09+05:30",
       "publishedAt": "2026-10-27T09:46:09.000Z"
-    },
-    {
-      "title": "PGCIL Engineer Trainee Online Form 2026",
-      "url": "/post/pgcil-engineer-trainee-2026",
-      "category": "latestJobs",
-      "slug": "pgcil-engineer-trainee-2026",
-      "publishedDate": "2026-11-03T14:53:12+05:30",
-      "publishedAt": "2026-11-03T09:23:12.000Z"
-    },
-    {
-      "title": "ONGC Apprentice Online Form 2026 (3047 Posts)",
-      "url": "/post/ongc-apprentice-2026",
-      "category": "latestJobs",
-      "slug": "ongc-apprentice-2026",
-      "publishedDate": "2026-11-02T18:11:07+05:30",
-      "publishedAt": "2026-11-02T12:41:07.000Z"
-    },
-    {
-      "title": "AFCAT 01/2027 Online Form",
-      "url": "/post/afcat-01-2027",
-      "category": "latestJobs",
-      "slug": "afcat-01-2027",
-      "publishedDate": "2026-11-02T16:42:16+05:30",
-      "publishedAt": "2026-11-02T11:12:16.000Z"
-    },
-    {
-      "title": "Bihar BCECE Sr. Resident/ Tutor Phase 3 Online Form 2026",
-      "url": "/post/bihar-bcece-sr-resident-tutor-phase-3-2026",
-      "category": "latestJobs",
-      "slug": "bihar-bcece-sr-resident-tutor-phase-3-2026",
-      "publishedDate": "2026-10-31T13:37:04+05:30",
-      "publishedAt": "2026-10-31T08:07:04.000Z"
     },
     {
       "title": "IIT GATE Online Form 2027",
@@ -6707,14 +6755,6 @@
       "slug": "ssc-cpo-si-capf-2026",
       "publishedDate": "2026-10-27T11:06:13+05:30",
       "publishedAt": "2026-10-27T05:36:13.000Z"
-    },
-    {
-      "title": "Armed Forces AFMS SSC Medical Officer Online Form 2026",
-      "url": "/post/armed-forces-afms-ssc-medical-officer-2026",
-      "category": "latestJobs",
-      "slug": "armed-forces-afms-ssc-medical-officer-2026",
-      "publishedDate": "2026-10-31T12:07:43+05:30",
-      "publishedAt": "2026-10-31T06:37:43.000Z"
     },
     {
       "title": "NTA SWAYAM July Online Form 2026",
@@ -6763,22 +6803,6 @@
       "slug": "upsc-principal-vice-principal-2026",
       "publishedDate": "2026-10-16T16:09:56+05:30",
       "publishedAt": "2026-10-16T10:39:56.000Z"
-    },
-    {
-      "title": "NTPC Assistant Executive Online Form 2025",
-      "url": "/post/ntpc-assistant-executive-recruitment-2025",
-      "category": "latestJobs",
-      "slug": "ntpc-assistant-executive-recruitment-2025",
-      "publishedDate": "17 February 2025",
-      "publishedAt": "2025-02-17T08:32:14.000Z"
-    },
-    {
-      "title": "UP Scholarship Application Status 2025",
-      "url": "/post/up-scholarship-application-status-2025",
-      "category": "latestJobs",
-      "slug": "up-scholarship-application-status-2025",
-      "publishedDate": "2025-02-11T17:49:20+05:30",
-      "publishedAt": "2025-02-11T12:19:20.000Z"
     },
     {
       "title": "Bihar BTSC Fishery Extension Officer Online Form 2026 – Last Date",
@@ -6835,14 +6859,6 @@
       "slug": "up-ghaziabad-ecce-educator-2026",
       "publishedDate": "2026-10-02T15:49:04+05:30",
       "publishedAt": "2026-10-02T10:19:04.000Z"
-    },
-    {
-      "title": "UP Aganwadi Bharti Online Form 2025 (Updated)",
-      "url": "/post/up-aganwadi-bharti-online-form-2025-updated",
-      "category": "latestJobs",
-      "slug": "up-aganwadi-bharti-online-form-2025-updated",
-      "publishedDate": "2025-02-08T13:30:57+05:30",
-      "publishedAt": "2025-02-08T08:00:57.000Z"
     },
     {
       "title": "SSC CHSL 2024 Option Form",
@@ -9525,12 +9541,36 @@
       "publishedAt": "2025-12-14T18:30:00.000Z"
     },
     {
-      "title": "UP Police Jail Warder Recruitment 2025 Short Notice Out For 2833 Post",
-      "url": "/post/up-police-jail-warder-recruitment-2025-sarkari-result-notice-out",
+      "title": "Hindustan Copper Limited HCL Apprentice Online Form 2026",
+      "url": "https://www.sarkariresult.com/2026/hcl-apprentice-nov26/",
       "category": "latestJobs",
-      "slug": "up-police-jail-warder-recruitment-2025-sarkari-result-notice-out",
-      "publishedDate": "1 December 2025",
-      "publishedAt": "2025-11-30T18:30:00.000Z"
+      "slug": "hcl-apprentice-nov26",
+      "publishedDate": "5 November 2026",
+      "publishedAt": "2026-11-04T18:30:00.000Z"
+    },
+    {
+      "title": "Indian Bank Apprentice Online Form 2026",
+      "url": "https://www.sarkariresult.com/2026/indian-bank-apprentice-nov-26/",
+      "category": "latestJobs",
+      "slug": "indian-bank-apprentice-nov-26",
+      "publishedDate": "7 November 2026",
+      "publishedAt": "2026-11-06T18:30:00.000Z"
+    },
+    {
+      "title": "BHU Non Teaching Various Post Online Form 2026",
+      "url": "https://www.sarkariresult.com/2026/bhu-non-teaching-post-nov26/",
+      "category": "latestJobs",
+      "slug": "bhu-non-teaching-post-nov26",
+      "publishedDate": "7 November 2026",
+      "publishedAt": "2026-11-06T18:30:00.000Z"
+    },
+    {
+      "title": "Bihar Vidhan Sabha JSA and Office Attendant Post Online Form 2026",
+      "url": "https://www.sarkariresult.com/2026/bihar-vidhan-sabha-recruitment/",
+      "category": "latestJobs",
+      "slug": "bihar-vidhan-sabha-recruitment",
+      "publishedDate": "7 November 2026",
+      "publishedAt": "2026-11-06T18:30:00.000Z"
     },
     {
       "title": "Railway RRB NTPC Graduate Level Online Form 2026 | Date Extended",
@@ -9755,38 +9795,6 @@
       "slug": "nwr-rrc-jaipur-apprentices-04-2026",
       "publishedDate": "22 October 2026",
       "publishedAt": "2026-10-21T18:30:00.000Z"
-    },
-    {
-      "title": "BHEL Artisan Various Trade Post Online Form 2026",
-      "url": "https://www.sarkariresult.com/2026/bhel-artisan-various-trade-oct26/",
-      "category": "latestJobs",
-      "slug": "bhel-artisan-various-trade-oct26",
-      "publishedDate": "30 October 2026",
-      "publishedAt": "2026-10-29T18:30:00.000Z"
-    },
-    {
-      "title": "UPSSSC Physical Instructor & Other Post Online Form 2026",
-      "url": "https://www.sarkariresult.com/2026/upsssc-23-exam-2026/",
-      "category": "latestJobs",
-      "slug": "upsssc-23-exam-2026",
-      "publishedDate": "23 October 2026",
-      "publishedAt": "2026-10-22T18:30:00.000Z"
-    },
-    {
-      "title": "Supreme Court of India Court Master Online Form 2026",
-      "url": "https://www.sarkariresult.com/2026/sci-court-master-oct26/",
-      "category": "latestJobs",
-      "slug": "sci-court-master-oct26",
-      "publishedDate": "19 October 2026",
-      "publishedAt": "2026-10-18T18:30:00.000Z"
-    },
-    {
-      "title": "ICSIL Data Entry Operator DEO Post Online Form 2026",
-      "url": "https://www.sarkariresult.com/2026/icsil-data-entry-operator-deo-oct26/",
-      "category": "latestJobs",
-      "slug": "icsil-data-entry-operator-deo-oct26",
-      "publishedDate": "17 October 2026",
-      "publishedAt": "2026-10-16T18:30:00.000Z"
     }
   ],
   "answerKeys": [
@@ -16644,7 +16652,7 @@
     "upessc-assistant-professor-04-2026": {
       "publishedDate": "10 September 2026",
       "publishedAt": "2026-09-09T18:30:00.000Z",
-      "lastDate": "08/09/2026\nLast Date for Registration : 07/10/2026\nPay Exam Fee Last Date :07/10/2026 \nLast Date Correction :11/10/2026\nUPESSC Assistant Professor Exam Date : 19-20 November 2026\nExam City Available : Before Exam\nAdmit Card Available :Before Exam\nAnswer Key Available : As Per Schedule\nResult Declared :As Per Schedule : Application Fee\n\nGeneral / OBC / EWS: 2000/-\nSC / ST : 1500/-\nPH (Divyang) : 1000/-\nPay the Examination Fee Debit Card, Credit Card, Net Banking, UPI Fee Mode Only."
+      "lastDate": "Important Dates\n\nApplication Begin : 08/09/2026\nLast Date for Registration : 07/10/2026\nPay Exam Fee Last Date :07/10/2026 \nLast Date Correction :11/10/2026\nUPESSC Assistant Professor Exam Date : 19-20 November 2026\nExam City Available : 08/11/2026\nAdmit Card Available :15/11/2026\nAnswer Key Available : As Per Schedule\nResult Declared :As Per Schedule : Application Fee\n\nGeneral / OBC / EWS: 2000/-\nSC / ST : 1500/-\nPH (Divyang) : 1000/-\nPay the Examination Fee Debit Card, Credit Card, Net Banking, UPI Fee Mode Only."
     },
     "upessc-assistant-professor-bed-2026": {
       "publishedDate": "29 April 2026",
@@ -16676,8 +16684,8 @@
       "lastDate": "Important Dates\n\nApplication Begin :21/07/2026\nLast Date for Apply Online :20/08/2026\nPay Exam Fee Last Date :20/08/2026\nCorrection Last Date : 23/08/2026\nUPESSC Principal Exam Date : 24/09/2026\nExam City Available : 14/09/2026\nAdmit Card Available : 21/09/2026\nAnswer Key Available : 26/09/2026 : Application Fee\n\nGeneral / OBC / EWS : 3000/-\nSC / ST / PH : 3000/-\nPay the Exam Fee Through Online / Offline Fee Mode Only"
     },
     "upessc-prt-assistant-teacher-2026": {
-      "publishedDate": "2026-11-05T14:41:56+05:30",
-      "publishedAt": "2026-11-05T09:11:56.000Z",
+      "publishedDate": "2026-11-07T11:33:33+05:30",
+      "publishedAt": "2026-11-07T06:03:33.000Z",
       "lastDate": "04 November 2026"
     },
     "upessc-up-assistant-professor-2026": {
@@ -17674,13 +17682,13 @@
       "lastDate": "Important Dates\n\nApplication Begin : 21/05/2026\nLast Date for Apply Online : 25/06/2026  upto 11 PM Only\n\nOnline Fee Payment Last Date :  26/06/2026\nCorrection Date : 01-07 July 2026\nExam Date Tier I :  30 September to 30 October 2026\nAnswer Key Available : 04/11/2026\nExam Date Tier II : December 2026 : Application Fee\n\nGeneral / OBC / EWS: 100/-\nSC / ST / PH : 0/- (Nil)\nAll Category Female : 0/- (Exempted)\nCorrection Fee First Time : 200/-\nCorrection Fee Second Time : 500/-\nPay the Examination Fee Through Debit Card, Credit Card, Net Banking, UPI Fee Mode Only."
     },
     "rrb-ntpc-102-ug-level-07-2026": {
-      "publishedDate": "2026-11-06T17:42:05+05:30",
-      "publishedAt": "2026-11-06T12:12:05.000Z",
+      "publishedDate": "2026-11-07T13:00:41+05:30",
+      "publishedAt": "2026-11-07T07:30:41.000Z",
       "lastDate": "13 November 2026"
     },
     "rrb-ntpc-graduate-level-06-2026": {
-      "publishedDate": "2026-11-06T20:21:01+05:30",
-      "publishedAt": "2026-11-06T14:51:01.000Z",
+      "publishedDate": "2026-11-07T10:21:09+05:30",
+      "publishedAt": "2026-11-07T04:51:09.000Z",
       "lastDate": "08 November 2026 (Extended)"
     },
     "itbp-head-constable-motor-mechanic-2026": {
@@ -18148,8 +18156,8 @@
       "lastDate": "Important Dates\n\nApplication Begin : 10/07/2026 Re-Open\nLast Date for Apply Online :24/07/2026\nLast Date Pay Exam Fee :24/07/2026\nForm Correction Last Date : 10-26 July 2026\nWith Late Fee Phase I Last Date :25/07/2026 to 31/07/2026\nWith Late Fee Phase II Last Date : 01/08/2026 to 23/09/2026\nExam Date :04/11/2026\nAdmit Card Available : 21/10/2026 : Application Fee\n\nGeneral / Other State : 540/-\nOBC / EWS / SC / ST: Rs. 290/–\nNote: Portal Charges Include: Rs. 40/-\nCorrection Charge: Rs. 50/-\nPhase I : 3000/- + Portal Fee\nPhase II : 25000/- + Portal Fee\nPay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking, Authorized Kiosk"
     },
     "railway-rrb-station-master-2026": {
-      "publishedDate": "2026-11-06T17:41:53+05:30",
-      "publishedAt": "2026-11-06T12:11:53.000Z",
+      "publishedDate": "2026-11-07T13:00:29+05:30",
+      "publishedAt": "2026-11-07T07:30:29.000Z",
       "lastDate": "25 November 2026"
     },
     "railway-rrb-isolated-categories-2026": {
@@ -18178,8 +18186,8 @@
       "lastDate": "14 July 2023"
     },
     "uppsc-ro-aro-online-form-2026": {
-      "publishedDate": "2026-11-06T17:41:57+05:30",
-      "publishedAt": "2026-11-06T12:11:57.000Z",
+      "publishedDate": "2026-11-07T13:00:33+05:30",
+      "publishedAt": "2026-11-07T07:30:33.000Z",
       "lastDate": "26 November 2026"
     },
     "nta-jee-mains-session-i-2027": {
@@ -18188,8 +18196,8 @@
       "lastDate": "22 November 2026"
     },
     "upessc-up-tgt-online-form-2026": {
-      "publishedDate": "2026-11-06T17:42:01+05:30",
-      "publishedAt": "2026-11-06T12:12:01.000Z",
+      "publishedDate": "2026-11-07T13:00:37+05:30",
+      "publishedAt": "2026-11-07T07:30:37.000Z",
       "lastDate": "23 November 2026"
     },
     "upessc-up-principal-inter-level-2026": {
@@ -18337,13 +18345,13 @@
       "lastDate": "28 April 2026"
     },
     "railway-rrb-ministerial-isolated-2026": {
-      "publishedDate": "2026-11-06T17:41:50+05:30",
-      "publishedAt": "2026-11-06T12:11:50.000Z",
+      "publishedDate": "2026-11-07T13:00:25+05:30",
+      "publishedAt": "2026-11-07T07:30:25.000Z",
       "lastDate": "04 December 2026"
     },
     "indian-bank-apprentice-2026": {
-      "publishedDate": "2026-11-04T14:09:53+05:30",
-      "publishedAt": "2026-11-04T08:39:53.000Z",
+      "publishedDate": "2026-11-07T12:59:43+05:30",
+      "publishedAt": "2026-11-07T07:29:43.000Z",
       "lastDate": "25 November 2026"
     },
     "railway-rrc-cr-apprentice-nov-2026": {
@@ -18352,8 +18360,8 @@
       "lastDate": "02 December 2026"
     },
     "bihar-vidhan-sabha-office-attendant-2026": {
-      "publishedDate": "2026-11-04T12:49:52+05:30",
-      "publishedAt": "2026-11-04T07:19:52.000Z",
+      "publishedDate": "2026-11-07T12:48:12+05:30",
+      "publishedAt": "2026-11-07T07:18:12.000Z",
       "lastDate": "06 December 2026"
     },
     "uppsc-various-post-2026": {
@@ -18362,8 +18370,8 @@
       "lastDate": "04 December 2026"
     },
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026": {
-      "publishedDate": "2026-11-04T12:15:13+05:30",
-      "publishedAt": "2026-11-04T06:45:13.000Z",
+      "publishedDate": "2026-11-07T12:50:09+05:30",
+      "publishedAt": "2026-11-07T07:20:09.000Z",
       "lastDate": "06 December 2026"
     },
     "semi-conductor-scl-various-post-2026": {
@@ -18713,7 +18721,7 @@
       "lastDate": "10 November 2026"
     },
     "Datesheet_ClassX%20_XII_2027_Main_06112026.pdf": {
-      "publishedDate": "",
+      "publishedDate": "7 November 2026",
       "publishedAt": "2026-11-07T04:32:38.649Z"
     },
     "bpsc-71th-exam-2025": {
@@ -18725,12 +18733,42 @@
       "lastDate": "Important Dates\n\nApplication Begin : 12/03/2026\nLast Date for Apply Offline  : 01/04/2026\nPay Exam Fee Last Date : 02/04/2026\nCorrection Date : 03-04 April 2026\nExam Date :17/11/2026\nExam City Available : 06/11/2026\nAdmit Card Available : Before Exam : Application Fee\n\nGeneral (UR) / OBC: 1900/-\nEWS: 1700/-\nSC / ST : 1700/-\nPay the Examination Fee Through Debit Card / Credit Card / Net Banking / Offline Only.",
       "publishedDate": "6 November 2026",
       "publishedAt": "2026-11-05T18:30:00.000Z"
+    },
+    "upsssc-bcg-technician-2024": {
+      "publishedDate": "2026-11-07T12:07:57+05:30",
+      "publishedAt": "2026-11-07T06:37:57.000Z",
+      "lastDate": "07 August 2024"
+    },
+    "railway-rrc-nr-apprentice-2026": {
+      "publishedDate": "2026-11-07T12:44:40+05:30",
+      "publishedAt": "2026-11-07T07:14:40.000Z",
+      "lastDate": "11 December 2026"
+    },
+    "hcl-apprentice-nov26": {
+      "lastDate": "Important Dates\n\nApplication Begin : 05/11/2026\nLast Date for Apply : 24/11/2026\nShort-listed candidates List Date : 08/12/2026 : Application Fees\n\nGeneral / OBC / EWS : 0/-\nSC / ST / PwBD : 0/-",
+      "publishedDate": "5 November 2026",
+      "publishedAt": "2026-11-04T18:30:00.000Z"
+    },
+    "indian-bank-apprentice-nov-26": {
+      "lastDate": "Important Dates\n\nApplication Begin : 05/11/2026\nLast Date for Apply Online : 25/11/2026\nComplete Form Last Date : 25/11/2026\nExam Date : As per Schedule\n\nAdmit Card Available : Before Exam\nResult Available : As per Schedule : Application Fee\n\nGeneral / OBC / EWS : 800/-\nSC / ST / PH : 175/-\nPay the Exam Fees Through Debit Card / Credit Card / Net Banking Only.",
+      "publishedDate": "7 November 2026",
+      "publishedAt": "2026-11-06T18:30:00.000Z"
+    },
+    "bhu-non-teaching-post-nov26": {
+      "lastDate": "Important Dates\n\nApplication Begin :26/10/2026\nLast Date for Apply Online :25/11/2026\nPay Exam Fee Last Date :25/11/2026\nExam Date : As per Schedule\nAdmit Card Available : Before Exam : Application Fee\n\nGroup A\nGeneral / OBC / EWS : 1000/-\nSC / ST / PH / Female : 0/-\nGroup B & C\nGeneral / OBC / EWS : 500/-\nSC / ST / PH / Female : 0/-\nPay the Exam Fee Through Online / Offline Fee Mode Only",
+      "publishedDate": "7 November 2026",
+      "publishedAt": "2026-11-06T18:30:00.000Z"
+    },
+    "bihar-vidhan-sabha-recruitment": {
+      "lastDate": "Important Dates\n\nApplication Begin : 07/11/2026\nLast Date for Apply Online : 06/12/2026\nLast Date Pay Exam Fee : 06/12/2026\nExam City Available : As Per Schedule \nAdmit Card Available : As Per Schedule : Application Fee\n\nFor Junior Secretariat Assistant\nGeneral / BC / Other State : 600/-\nSC / ST / PH : 150/-\nFemale Candidate (Bihar Dom.) : 150/-\nFor Office Attendant \nGeneral / BC / Other State : 400/-\nSC / ST / PH : 100/-\nFemale Candidate (Bihar Dom.) : 100/-\nPay the Exam Fee Through Online / Offline Fee Mode Only",
+      "publishedDate": "7 November 2026",
+      "publishedAt": "2026-11-06T18:30:00.000Z"
     }
   },
-  "fetchedAt": "2026-11-07T04:33:06.882Z",
+  "fetchedAt": "2026-11-08T03:27:22.928Z",
   "seo": {
-    "lastOptimized": "2026-11-07T04:33:18.655Z",
-    "totalPosts": 1444,
+    "lastOptimized": "2026-11-08T03:27:33.701Z",
+    "totalPosts": 1450,
     "websiteName": "All India Exam Result",
     "websiteUrl": "https://www.aiexamresult.com",
     "description": "Sarkari Result 2026 - Get fastest government job alerts, sarkari naukri, exam results, admit cards & answer keys. SSC, UPSC, Railway, Banking, UP, Bihar & all India exams."
