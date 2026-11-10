@@ -24,12 +24,6 @@
     "Management Trainee (Information Technology) : 05",
     "Management Trainee (Rajbhasha) : 02",
     "Management Trainee (Finance) : 10",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How Fill Form (Hindi Video) : Watch Video",
-    "Download Full Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RCFL Official Website",
     "Post Name : Total Post",
     "Management Trainee (Chemical) : 32",
@@ -49,15 +43,15 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/rcfmtfeb26/"
     },
     {
-      "label": "Watch Video",
+      "label": "How Fill Form (Hindi Video)",
       "url": "https://youtu.be/evWXq5SGoKA"
     },
     {
-      "label": "Click Here",
+      "label": "Download Full Notification",
       "url": "https://www.rcfltd.com/files/MT%202026.pdf"
     },
     {

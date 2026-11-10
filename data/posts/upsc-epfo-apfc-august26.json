@@ -13,23 +13,16 @@
     "Assistant Provident Fund Commissioner (APFC) : 80",
     "Post Name : UR",
     "APFC : 29",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsconline.nic.in/ora/"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/AtXg9DGcgkc"
     },
     {

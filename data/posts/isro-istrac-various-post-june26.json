@@ -20,25 +20,20 @@
     "Technician-B ITI Carpenter Post Code 002 : 01",
     "Draughtsman-B (Civil) Post Code : 003 : 01",
     "Draughtsman-B (Mechanical) Post Code : 004 : 01",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Candidate Login : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : ISRO Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html"
     },
     {
-      "label": "Click Here",
+      "label": "Candidate Login",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf"
     },
     {

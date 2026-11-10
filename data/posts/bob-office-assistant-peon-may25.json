@@ -50,44 +50,29 @@
     "Goa : 03",
     "Dadra and Nagar Haveli : 01",
     "Daman and Diu : 01",
-    "Android Apps : Apple IOS Apps",
-    "Download Final Result : Click Here",
-    "Download Main Admit Card : Click Here",
-    "Download Main Exam Notice : Click Here",
-    "Download Result : Click Here",
-    "Download Admit Card : Click Here",
-    "How to Download Admit Card (Video Hindi) : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
     "Download Notification : English | Hindi",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Image Resizer, JPG to PDF, Resume CV Maker and More Tools : Sarkari Result Tools",
     "Official Website : BOB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Final Result",
       "url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-07/List-of-Candidates-28-17.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Main Admit Card",
       "url": "https://ibpsonline.ibps.in/bobapr25/oecla_mar26/login.php?appid=2065471fa21d89c9d1936e27e01970c5"
     },
     {
-      "label": "Click Here",
+      "label": "Download Main Exam Notice",
       "url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-03/Notification-of-Links-to-dowload-Call-letter-12-20.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://ibpsonline.ibps.in/bobapr25/opecla_feb26/login.php?appid=5801100cbb3da9bfd57d947475d1149d"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ibpsonline.ibps.in/bobapr25/"
     },
     {

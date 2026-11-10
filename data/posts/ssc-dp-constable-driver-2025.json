@@ -13,42 +13,20 @@
     "SSC Delhi Police Constable Driver : 737 Post",
     "Post Name : General",
     "SSC Delhi Police Constable Driver : 351",
-    "Android Apps : Apple IOS Apps",
-    "Download Additional Result : Click Here",
-    "Download Marks : Click Here",
-    "Download Final Answer Key : Click Here",
-    "Download Result : List 1 | List 2",
-    "Download Result Notice / Cutoff : Click Here",
-    "Download Revised Vacancy : Click Here",
-    "Download Result : Click Here",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Self Slot Booking : Click Here",
-    "Self Slot Booking Notification : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tools Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Download Result : List 1 | List 2"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Additional Result",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_dpcd_25062026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Marks",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Final Answer Key",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_26052026.pdf"
     },
     {
@@ -60,31 +38,31 @@
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/ROLL_ESM_29042026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result Notice / Cutoff",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/writeup_29042026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Revised Vacancy",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice2_25022026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_31122025.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://ssc.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/self%20slot%20notice%20for%20DP(1).pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_28112025.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Self Slot Booking",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_DPCD_2025.pdf"
     }
   ],

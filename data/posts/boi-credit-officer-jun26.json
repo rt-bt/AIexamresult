@@ -17,25 +17,17 @@
     "Credit Officer (GBO Stream ) – MMGS-II : 274",
     "Credit Officer (GBO Stream ) – MMGS-III : 22",
     "Credit Officer (GBO Stream ) – SMGS-IV : 21",
-    "Android Apps : Apple IOS Apps",
     "Apply Online : Link Will be Active on 30/06/2026",
-    "Download Full Notification : Click Here",
-    "Sarkari Result PDF Tools Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Bank of India Officer Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
       "label": "Link Will be Active on 30/06/2026",
       "url": "https://bankofindia.bank.in/career/recruitment-notice"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://bankofindia.bank.in/documents/20121/28761619/Webnotice_2026_27_01-Notice.pdf/"
     },
     {

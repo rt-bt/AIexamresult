@@ -12,25 +12,20 @@
     "UPRTOU Course Name : UPRTOU Admission Eligibility",
     "UPRTOU BEd : Bachelor Degree/Master Degree in any discipline with 55% Marks from a Recognized University.\nMore Details Read the Notification.",
     "BEd (Special Education) : Bachelor Degree/Master Degree in any discipline with 55% Marks from a Recognized University.\nMore Details Read the Notification.",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download BEd Special Information Brochure : Click Here",
-    "Download BEd Information Brochure : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPRTOU Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://entrance.uprtouexam.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download BEd Special Information Brochure",
       "url": "https://entrance.uprtouexam.in/Content/B.Ed%20SE%20Information%20Brocher%202026-27%20New.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download BEd Information Brochure",
       "url": "https://entrance.uprtouexam.in/Content/B.Ed%20Information%20Brocher%202026-27.pdf"
     }
   ],

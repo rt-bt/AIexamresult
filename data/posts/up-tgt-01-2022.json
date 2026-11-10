@@ -41,31 +41,12 @@
     "Balika : 0",
     "Music Playing : Balak",
     "Balika : 03",
-    "Android Apps : Apple IOS Apps",
-    "Download Document Verification Letter : Click Here",
-    "Download Result : : विज्ञप्ति, : Science, : Hindi, : Sanskrit, : Home Science, : Social Science, : Urdu, : Music Instrumental, : Music Vocal, : Biology, : Maths, : Art, : English, : Agriculture, : Physical Education, : Commerce",
-    "How to Check Result (Video Hindi) : Click Here",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "How to Check Exam City / Admit Card (Video Hindi) : Click Here",
-    "Download Subject Wise Exam Schedule : Click Here",
-    "Download New Exam Notice : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download UP TGT Syllabus : Click here",
-    "Download UP TGT Notification : Click here",
-    "Join Our Telegram Channel : Click Here",
-    "UPSESSB Official Website : Click Here"
+    "Download Result : : विज्ञप्ति, : Science, : Hindi, : Sanskrit, : Home Science, : Social Science, : Urdu, : Music Instrumental, : Music Vocal, : Biology, : Maths, : Art, : English, : Agriculture, : Physical Education, : Commerce"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Document Verification Letter",
       "url": "https://www.upessc.net/tgt2022dvletter/Login.aspx"
     },
     {
@@ -133,35 +114,35 @@
       "url": "https://upessc.up.gov.in/Notice/7821-36a5-489c-4597-ca0b.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Result (Video Hindi)",
       "url": "https://tinyurl.com/5h5pz25p"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://www.upessc.net/tgtqsobj2026/Login.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://admitcards.upessc.org/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://youtu.be/gZd8zUGM4pg"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Exam City / Admit Card (Video Hindi)",
       "url": "https://upessc.up.gov.in/Notice/71ab-71c2-4080-b927-5804.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Subject Wise Exam Schedule",
       "url": "https://tinyurl.com/567nr9tp"
     },
     {
-      "label": "Click Here",
+      "label": "Download New Exam Notice",
       "url": "https://upsessb.pariksha.nic.in/Agencies.aspx?uTVe3S4xVOs1PaOekpDaJg=="
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "http://www.upsessb.org"
     }
   ],

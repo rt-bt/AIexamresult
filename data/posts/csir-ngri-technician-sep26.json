@@ -11,16 +11,12 @@
     "Important Dates\n\nApplication Begin : 05/09/2026\nLast Date for Apply : 04/10/2026\nPay Exam Fee Last Date : 04/10/2026\nExam Date : As Per Schedule\nAdmit Card Available : Before Exam : Application Fees\n\nGeneral / OBC / EWS : 500/-\nSC / ST / PH : 0/-\nAll Female Category : 0/-\nPay the Examination Fee Through Debit Card / Credit Card / Net Banking / Online Only.",
     "Post Name : Total Post",
     "Techinician : 21",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : English | Hindi",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Download Notification : English | Hindi"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://tiru.ngri.res.in/ngri_tech/"
     },
     {
@@ -32,7 +28,7 @@
       "url": "https://tiru.ngri.res.in/ngri_tech/files/NGRI_Advt_Technician2026_hin.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Official Website",
       "url": "https://www.ngri.res.in/"
     }
   ],
@@ -83,6 +79,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The last date to submit online application for CSIR National Geophysical Research Institute Recruitment 2026 Apply Online for 21 Post is : CSIR National Geophysical Research Institute Recruitment 2026 Apply Online for 21 Post."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is the official website for CSIR National Geophysical Research Institute Recruitment 2026 Apply Online for 21 Post?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The official website link is https://www.ngri.res.in/. You can also access direct application links in the Important Links table on this page."
             }
           },
           {

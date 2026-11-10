@@ -14,63 +14,44 @@
     "B : Junior Translation Officer(JTO) in Armed Forces Headquarters (AFHQ)",
     "C : Junior Hindi Translator (JHT)/ Junior Translation Officer(JTO)/Junior Translator (JT) in various Central Government Ministries/ Departments/ Organizations",
     "D : Senior Hindi Translator (SHT)/Senior Translator (ST) in various Central Government Ministries/ Departments/ Organizations",
-    "Android Apps : Apple IOS Apps",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Check Exam City / Admit Card : Click Here",
-    "How to Check Exam City (Video Hindi) : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Official Telegram Channel : Click Here",
     "Official Website : SSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_21092026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City / Admit Card",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Exam City (Video Hindi)",
       "url": "https://youtu.be/2wXoIC8pt2o"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_12082026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "https://tinyurl.com/2jmh4a75"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cht_2026.pdf"
     },
     {

@@ -23,27 +23,16 @@
     "SSB Constable Waiter : 03",
     "SSB Constable Carpenter : 04",
     "SSB Constable Nursing Orderly : 01",
-    "Android Apps : Apple IOS Apps",
-    "Download PET PST Exam Date : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "Download Notification : Click Here",
-    "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : SSB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download PET PST Exam Date",
       "url": "https://applyssb.com/SSB_CT_25/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://youtu.be/PiRe0Dz7YT8"
     },
     {

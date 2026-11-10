@@ -17,84 +17,56 @@
     "Staff & Welfare Inspector : 24",
     "Scientific Assistant Training : 02",
     "Lab Assistant Grade 3 Chemist & Metallurgist : 39",
-    "Scientific Supervisor / Ergonomics and Training : 01",
-    "Android Apps : Apple IOS Apps",
-    "Download Result / Score Card : Click Here",
-    "Download RRB Ajmer Result : Click Here",
-    "Download Other RRB Zone Result : Click Here",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Check Exam City Details : Click Here",
-    "Exam Date Notice : Click Here",
-    "Check Application Status : Click Here",
-    "Download Application Status Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tool Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Scientific Supervisor / Ergonomics and Training : 01"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Result / Score Card",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101492/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download RRB Ajmer Result",
       "url": "https://rrb.indianrailways.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Other RRB Zone Result",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101492/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://www.rrbbbs.gov.in/documentexplorer.php?prmt=TVRrMU5BPT0="
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101492/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101492/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://www.rrbranchi.gov.in/upload/files/pdf/11_26_32am265f1c4fb8f491d8c113b56a03872f52.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Exam Date Notice",
       "url": "https://www.rrbapply.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Check Application Status",
       "url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/Application_Status_08_20252.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Application Status Notice",
       "url": "https://www.rrbapply.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/Final_CEN_08_2025_Isolated_Categories_29_12_2025_Publish_English2.pdf"
     },
     {
-      "label": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://indianrailways.gov.in/"
     }
   ],

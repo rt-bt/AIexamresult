@@ -25,41 +25,29 @@
     "Manager (Commercial) : 09",
     "Manager (Corporate Planning & Management Services) : 01",
     "Manager (Corporate Communications) : 02",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : AAI Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ibpsreg.ibps.in/aaioct25/oecla_sep26/login.php?appid=c29840a936e11a8543bb8d3a80f48ed4"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://www.aai.aero/sites/default/files/examdashboard_pressnote/Exam%20Notice.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/aaioct25/"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/aUrmwZGxgMc"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.aai.aero/sites/default/files/examdashboard_advertisement/Detailed%20Advertisement%2012-2026-CHQ.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "AAI Official Website",

@@ -13,38 +13,29 @@
     "Assistant : 500",
     "Post Name : UR",
     "Assistant : 255",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Phase II Mains Admit Card : Click Here",
-    "Download Pre Result : Click Here",
-    "Download Admit Card : Click Here",
-    "How To Download Admit Card (Hindi Video) : Watch Video",
-    "Apply Online : Click Here",
     "How to Fill Form (Video Hindi) : Version 1 | Version 2",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : NICL Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Phase II Mains Admit Card",
       "url": "https://ibpsreg.ibps.in/nicljul26/oecla_sep26/login.php?appid=1005dd3fef2776d12dc0eb1dd2d5c320"
     },
     {
-      "label": "Click Here",
+      "label": "Download Pre Result",
       "url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/List%20of%20Roll%20Numbers%20of%20Provisionally%20Shortlisted%20Candidates.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ibpsreg.ibps.in/nicljul26/oecla_aug26/login.php?appid=a926805370094a107b2689a5bce28ba4"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Download Admit Card (Hindi Video)",
       "url": "https://youtu.be/uPsYX_nL7ds"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/nicljul26/"
     },
     {
@@ -54,10 +45,6 @@
     {
       "label": "Version 2",
       "url": "https://youtu.be/spiT-E5uhlA"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "NICL Official Website",

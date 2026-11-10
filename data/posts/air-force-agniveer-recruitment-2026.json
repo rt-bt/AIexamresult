@@ -19,12 +19,7 @@
     "Payment Mode : Online via Debit Card / Credit Card / Net Banking / UPI.",
     "Post Name : Eligibility",
     "Air Force Agniveer : 12th Passed / Engg. Diploma / 02 Years Vocational Course.\nOnly Unmarried Candidates are Eligible.",
-    "Exam Result : Download",
-    "Answer Key : Click Here",
-    "Exam City : Click Here",
-    "Apply Online : Click Here",
-    "Notification : Click Here",
-    "Official Website : Click Here"
+    "Exam Result : Download"
   ],
   "applicationFee": [],
   "importantLinks": [
@@ -33,11 +28,11 @@
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/97277/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Exam Result",
       "url": "https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Advt%20Agniveervayu%2001%20of%2027.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Answer Key",
       "url": "https://iafrecruitment.edcil.co.in/"
     }
   ],

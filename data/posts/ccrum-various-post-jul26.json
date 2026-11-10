@@ -33,21 +33,16 @@
     "Library & Information Assistant : 03",
     "Proof Reader : 01",
     "Hindi Assistant : 02",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : CCRUM Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ccrum.in/register"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://ccrum.res.in/writereaddata/UploadFile/CCRUM%20Detailed%20Vacancy%20Advt%202026%20HN-EN639183703712803749.pdf"
     },
     {

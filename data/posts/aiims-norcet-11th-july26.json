@@ -27,14 +27,6 @@
     "AIIMS VIJAYPUR : Jammu",
     "AIIMS GUWAHATI : Assam",
     "AIIMS BATHINDA : Punjab",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Result : Click Here",
-    "Download Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill (Hindi Video) : Watch Video",
-    "Download Short Notice : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Official Website",
     "AIIMS Name : State Name",
     "AIIMS RAE BARELI : Uttar Pradesh",
@@ -55,24 +47,20 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://rrpdocuments.aiimsexams.ac.in/1789735741022-879588216.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260918%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260918T130639Z&X-Amz-Expires=604800&X-Amz-Signature=cb06b1e70ebbe9aba547ee58f205b0e1f0768c5137934223e8989a0b46ce7b30&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://aiimsexams.ac.in/advertisement/6a6350f7e5a81c4267f4ff04"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.aiimsexams.ac.in/advertisement/6a6350f7e5a81c4267f4ff04"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill (Hindi Video)",
       "url": "https://youtu.be/u-ye-Ng58zk"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "Official Website",

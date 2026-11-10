@@ -20,26 +20,20 @@
     "Assistant Engineer : 02",
     "Junior Engineer : 03",
     "Junior Translation Officer : 01",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : IIT BHU Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://iitbhunt.samarth.edu.in/index.php/site/login"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/kdZBkbFG1WI"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://iitbhu.ac.in/contents/institute/2026/alerts/alerts_adv_032026-27.pdf"
     },
     {

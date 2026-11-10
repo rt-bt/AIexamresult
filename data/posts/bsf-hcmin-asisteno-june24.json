@@ -24,60 +24,37 @@
     "SSB : ASI Steno",
     "HC Ministerial : 03",
     "Assam Rifles AR : HC Ministerial",
-    "Android Apps : Apple IOS Apps",
-    "Download Objection : Click Here",
-    "Download Objection Notice : Click Here",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Download Short Notice : Click Here",
-    "Image Resizer, Age Calculator, Resume CV Maker, JPG to PDF and More Tools : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BSF Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Objection",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/102021/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Objection Notice",
       "url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1789982259.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/102021/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1788950396.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://cdn.digialm.com//EForms/configuredHtml/1258/102021/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://rectt.bsf.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://rectt.bsf.gov.in/static/bsf/pdf/234fb396-0d25-11ef-ba98-0a050616f7db.pdf?rel=2024060301"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "BSF Official Website",

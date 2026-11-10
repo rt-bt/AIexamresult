@@ -36,22 +36,6 @@
     "RRB Secunderabad : 68",
     "RRB Siliguri : 35",
     "RRB Thiruvananthapuram : 45",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Check Exam City / Download Admit Card : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Check Application Status : Click Here",
-    "Download Application Status Notice : Click Here",
-    "Download Revised Exam Notice : Click Here",
-    "Download Exam Date Notice : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Vacancy Increase Notice : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Zone Wise Vacancy : Click Here",
-    "Download Post Wise Eligibility : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RRB Official Website",
     "RRB Name : UR",
     "RRB Ahmedabad : 45",
@@ -79,24 +63,20 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Check Exam City / Download Admit Card",
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/102815/9hhNyUtYzKG0WENxBk/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://www.rrbapply.gov.in/#/auth/landing"
     },
     {
-      "label": "Click Here",
+      "label": "Check Application Status",
       "url": "https://www.rrbapply.gov.in/#/auth/landing"
     },
     {
-      "label": "Watch Video",
+      "label": "Download Application Status Notice",
       "url": "https://youtu.be/lQ9xwPgYljo"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "RRB Official Website",

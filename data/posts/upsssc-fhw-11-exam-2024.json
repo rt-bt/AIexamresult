@@ -13,50 +13,33 @@
     "Health Worker Female : 5272",
     "Post Name : General",
     "Female Health Worker : 2399",
-    "Android Apps : Apple IOS Apps",
-    "DV Document Upload : Click Here",
-    "Download DV Document UPload Notice : Click Here",
-    "Download Result : Click Here",
-    "Download Cutoff : Click Here",
-    "Download Revised Question Paper with Answer Key : Click Here",
-    "Download Question Paper with Answer Key : Click Here",
-    "For Online Objection : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Find More UPSSSC Latest Vacancy Through PET 2023 : Click Here",
     "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "DV Document Upload",
       "url": "https://upsssc.gov.in/Modify/Applicant_Login_DocUploadForDV.aspx?ID=DV"
     },
     {
-      "label": "Click Here",
+      "label": "Download DV Document UPload Notice",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo="
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://upsssc.gov.in//ResultsDire.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Cutoff",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?wmitehIaId11up5AvNh7t+h0IENwDGBTByhSMOVNjiU="
     },
     {
-      "label": "Click Here",
+      "label": "Download Revised Question Paper with Answer Key",
       "url": "https://examqp.com/upssscHealthWorkFv01/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Question Paper with Answer Key",
       "url": "https://upsssc.gov.in/AllNotifications.aspx"
     },
     {

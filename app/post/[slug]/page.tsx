@@ -663,12 +663,50 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     "sarkariresult.com", "resultbharat.com", "sarkarialert.net", "rojgarresult.com"
   ];
 
+  // Extract any link label candidates from importantDates that were mistakenly formatted as text lines
+  const potentialDateLinks: { label: string; action: string }[] = [];
+  (post.importantDates || []).forEach((d: string) => {
+    if (typeof d === "string" && /:s*(?:Click Here|Watch Video|Download|Official|Link)/i.test(d)) {
+      const idx = d.indexOf(":");
+      if (idx !== -1) {
+        const rawLabel = d.substring(0, idx).trim();
+        const rawAction = d.substring(idx + 1).trim();
+        if (rawLabel && !/^(?:android apps|apple ios|post name|post date|short info)/i.test(rawLabel)) {
+          potentialDateLinks.push({ label: rawLabel, action: rawAction });
+        }
+      }
+    }
+  });
+
+  let dateLinkIdx = 0;
   const cleanLinks = (post.importantLinks || []).map((l: { label: string; url: string | undefined }) => {
     let label = (l.label || "").trim();
     const half = Math.floor(label.length / 2);
     if (label.length > 4 && label.slice(0, half) === label.slice(half)) {
       label = label.slice(0, half).trim();
     }
+
+    // Auto-heal generic labels like "Click Here" or "Watch Video" using recovered link lines or URL heuristics
+    const lower = label.toLowerCase();
+    if (lower === "click here" || lower === "clickhere" || lower === "watch video" || lower === "link" || !label) {
+      if (dateLinkIdx < potentialDateLinks.length) {
+        label = potentialDateLinks[dateLinkIdx++].label;
+      } else if (l.url) {
+        const u = l.url.toLowerCase();
+        if (u.includes("login") || u.includes("apply") || u.includes("registration")) label = "Apply Online / Candidate Login";
+        else if (u.includes("admit") || u.includes("hallticket") || u.includes("city")) label = "Check Exam City / Admit Card";
+        else if (u.includes("answer") || u.includes("key")) label = "Download Answer Key";
+        else if (u.includes("result") || u.includes("score")) label = "Check Exam Result";
+        else if (u.includes("syllabus")) label = "Download Syllabus PDF";
+        else if (u.includes("vacancy")) label = "Download Vacancy Details Notice PDF";
+        else if (u.includes("schedule") || u.includes("date")) label = "Download Exam Schedule Notice PDF";
+        else if (u.includes("notice") || u.includes("adv") || u.includes("notification")) label = "Download Official Notification PDF";
+        else if (u.endsWith(".pdf") || u.includes(".pdf?")) label = "Download Official Notice PDF";
+        else if (u.includes("youtu")) label = "How to Apply / Check Status (Video Guide)";
+        else label = "Official Portal / Direct Link";
+      }
+    }
+
     return { ...l, label };
   }).filter((l: { label: string; url: string | undefined }) => {
     if (!l.url || l.url === "#" || l.url.startsWith("javascript")) return false;
@@ -678,8 +716,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     // Disallow pure spam / social / promotional competitor app links
     if (lowerLabel.includes("whatsapp") || lowerLabel.includes("telegram") || lowerLabel.includes("instagram") ||
         lowerLabel.includes("youtube") || lowerLabel.includes("mobile app") || lowerLabel.includes("join channel") ||
-        lowerLabel.includes("download app") || lowerUrl.includes("play.google.com") || lowerUrl.includes("t.me") ||
-        lowerUrl.includes("whatsapp.com") || lowerUrl.includes("instagram.com") || lowerUrl.includes("youtube.com")) {
+        lowerLabel.includes("download app") || lowerLabel.includes("apple ios") || lowerLabel.includes("android app") ||
+        lowerUrl.includes("play.google.com") || lowerUrl.includes("itunes.apple.com") || lowerUrl.includes("apps.apple.com") ||
+        lowerUrl.includes("t.me") || lowerUrl.includes("whatsapp.com") || lowerUrl.includes("instagram.com")) {
       return false;
     }
 
@@ -834,7 +873,18 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               </div>
 
               {/* Important Dates */}
-              {post.importantDates && post.importantDates.length > 0 && (
+              {(() => {
+                const filteredDates = (post.importantDates || []).filter((d: string) => {
+                  if (typeof d !== "string") return false;
+                  const lower = d.toLowerCase();
+                  if (lower.includes("click here") || lower.includes("watch video") || lower.includes("apple ios") ||
+                      lower.includes("android app") || lower.includes("sarkari result") || lower.includes("telegram | whatsapp")) {
+                    return false;
+                  }
+                  return true;
+                });
+                if (filteredDates.length === 0) return null;
+                return (
                 <TableCard icon={<CalendarDays className="h-4 w-4" />} title="Important Dates" gradient="border-b border-brand/10 bg-brand/[0.04]">
                   <div className="overflow-x-auto">
                     <table className="w-full text-sm">
@@ -845,7 +895,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-gray-50">
-                        {post.importantDates.map((d: string, i: number) => {
+                        {filteredDates.map((d: string, i: number) => {
                           const lower = d.toLowerCase();
                           let badge = "bg-gray-100 text-gray-600";
                           if (lower.includes("last date")) badge = "bg-red-50 text-red-700";
@@ -875,7 +925,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     </table>
                   </div>
                 </TableCard>
-              )}
+                );
+              })()}
 
               {/* Application Fee */}
               {post.applicationFee && post.applicationFee.length > 0 && (

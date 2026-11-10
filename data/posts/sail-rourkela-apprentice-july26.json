@@ -60,12 +60,6 @@
     "Diploma in Operation Theatre Technology DOTT : 0",
     "Data Entry Operation PGDCA DEO : 0",
     "Diploma ain Pharmacy D Pharma DP : 0",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online (ITI Trade Apprentice) : Click Here",
-    "Apply Online (Graduate / Technician Apprentice) : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Sail Career Official Website",
     "Trade Name : ITI",
     "AOCP : 10",
@@ -117,15 +111,15 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online (ITI Trade Apprentice)",
       "url": "https://www.apprenticeshipindia.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online (Graduate / Technician Apprentice)",
       "url": "https://nats.education.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/RSP_News%20&%20Jobs_17072026_140526.pdf"
     },
     {

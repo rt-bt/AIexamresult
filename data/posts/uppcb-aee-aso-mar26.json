@@ -15,38 +15,26 @@
     "Post Name : General (UR)",
     "Assistant Environmental Engineer : 11",
     "Assistant Scientific Officer : 06",
-    "Android Apps : Apple IOS Apps",
-    "Download Interview Later : Click Here",
-    "Download Interview Schedule : Click Here",
-    "Download Result : Click Here",
-    "Download Admit Card : Click Here",
     "Apply Online : Registration | Login",
-    "How to Fill Form (Video Hindi) : Click Here",
     "Download Notification : English | Hindi",
-    "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPPCB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Interview Later",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/33124/97760/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Interview Schedule",
       "url": "https://uppcb.up.gov.in/downloadmedia/UploadNews/pdf/C_202606111843447640.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://uppcb.up.gov.in/downloadmedia/UploadNews/pdf/C_202606081954315636.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://cdn.digialm.com//EForms/configuredHtml/33124/97760/login.html"
     },
     {
@@ -54,7 +42,7 @@
       "url": "https://cdn.digialm.com/EForms/configuredHtml/33124/97760/Registration.html"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "https://tinyurl.com/rmyab44x"
     },
     {

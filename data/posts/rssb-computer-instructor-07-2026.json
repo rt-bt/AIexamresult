@@ -13,14 +13,9 @@
     "Post Name : Total Post",
     "Senior Computer Instructor : 322\nTSP Area : 34 Post\nNon TSP Area : 322 Post",
     "Basic Computer Instructor : 3629\nTSP Area : 693 Post\nNon TSP Area : 2936 Post",
-    "Android Apps : Apple IOS Apps",
     "Download BCI Answer Key : Paper I (Paper Code 66K) | Paper II (Paper Code PQQ)",
     "Download SCI Answer Key : Paper I(Paper Code 25RK) | Paper II(Paper Code DU15)",
     "Download Admit Card : Server I | Server II",
-    "Download Exam Schedule & Notice : Click Here",
-    "Apply Online (Through OTR) : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RSSB Official Website",
     "Post Name : Total Post",
     "Senior Computer Instructor : 322\nTSP Area : 34 Post\nNon TSP Area : 322 Post",
@@ -31,14 +26,6 @@
     {
       "label": "Rajasthan Staff Selection Board",
       "url": "https://rssb.rajasthan.gov.in/"
-    },
-    {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
     },
     {
       "label": "Paper I (Paper Code 66K)",
@@ -65,16 +52,12 @@
       "url": "https://sso.rajasthan.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Schedule & Notice",
       "url": "https://rssb.rajasthan.gov.in/storage/news_item/1786516810.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online (Through OTR)",
       "url": "https://sso.rajasthan.gov.in/signin"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "RSSB Official Website",

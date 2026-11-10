@@ -15,28 +15,18 @@
     "Sub Inspector (AP) Scheduled Area : 25 Post",
     "Sub Inspector (IB) : 26 Post",
     "Platoon Commander (RAC) : 64 Post",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Interview Letter : Click Here",
-    "Download Interview Notice : Click Here",
     "Download Result : Qualified | Not Qualified",
-    "Download Answer Key : Click Here",
     "Download Admit Card : Server-1 | Server-2",
-    "Download Exam City Notice : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Candidate Login : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Interview Letter",
       "url": "https://rssbasonline.com/Interview/Index"
     },
     {
-      "label": "Click Here",
+      "label": "Download Interview Notice",
       "url": "https://rssb.rajasthan.gov.in/storage/news_item/1782999914.pdf"
     },
     {
@@ -48,7 +38,7 @@
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/6AFC102BF0A44BC59C0230C9E9C464B7.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://rpsc.rajasthan.gov.in/answerkeys"
     },
     {
@@ -60,19 +50,19 @@
       "url": "https://sso.rajasthan.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/BBEB9240-4C76-430E-AE10-9753AFD0C0AE.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/8C523A0A-7955-4E22-ABBF-7E00CF4BAFB6.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://applyssb.com/SSB_HC_25/applicationAfterIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Candidate Login",
       "url": "https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/B87284F000614D55999928D873BD8B3E.pdf"
     },
     {

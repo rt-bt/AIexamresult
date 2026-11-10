@@ -25,36 +25,25 @@
     "Post Name : UR",
     "Management Trainee : 22",
     "Assistant Officer : 15",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Concor India Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://www.concorindia.co.in/recruitment-notice?lang=hi"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/1181/101565/Index.html"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/3jlfhog8XRk"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://cms.concorindia.co.in:8000/uploads/cms/pdf/Asf6Xc3Mnw5BWdp_FinalAdvertisement-18thAug2026(Published).pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "Concor India Official Website",

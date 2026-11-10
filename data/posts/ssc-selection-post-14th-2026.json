@@ -13,73 +13,45 @@
     "Matric : Class 10 High School Exam in Any Recognized Board in India.",
     "Intermediate : 10+2 Intermediate Exam in Any Recognized Board in India.",
     "Graduation : Bachelor Degree in Any Stream in Any Recognized University in India.",
-    "Android Apps : Apple IOS Apps",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "How to OTR Registration (Video Hindi) : Click Here",
-    "Download Notification : Click Here",
-    "Region / Post Wise Vacancy Details : Click Here",
-    "Download Syllabus : Click Here",
-    "Find More SSC Updates : Click Here",
-    "For SSC OTR Registration : Click Here",
-    "Image Resizer, Resume CV Maker, Age Calculator and More Tools : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : SSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_rhq.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_21082026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_21082026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "https://tinyurl.com/3j4kf83b"
     },
     {
-      "label": "Click Here",
+      "label": "How to OTR Registration (Video Hindi)",
       "url": "https://tinyurl.com/3etfsubc"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://ssc.gov.in/rhq-selection-post/rhq-post-details"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "SSC Official Website",

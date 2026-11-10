@@ -15,52 +15,37 @@
     "Post Name : General",
     "Nakshanveesh Cartographer : 86",
     "Manchitrak : 16",
-    "Android Apps : Apple IOS Apps",
-    "Document Verification : Click Here",
-    "Document Verification Notice : Click Here",
-    "Download Result : Click Here",
-    "Download Result Notice : Click Here",
-    "Download Eligibility Result : Click Here",
-    "Download Eligibility Result Notice : Click Here",
-    "Download Syllabus : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
     "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Document Verification",
       "url": "https://upsssc.gov.in//Modify/Applicant_Login_DocUploadForDV.aspx?ID=DV"
     },
     {
-      "label": "Click Here",
+      "label": "Document Verification Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?ciQ7IDrUJziG9nnjhMn0KE8yoN0YZEi5+tawZBAfdPo="
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=162&Result_Type=M&Exam_Code=7&Advt_Code=725&Dept_Code=526&Post_Code=1&OnlyIntview=No"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?dFoDzBfvy+uL2Ja5RTYaLbZ1MSXtXbcsDv6TLwxS6hw="
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Result",
       "url": "https://upsssc.gov.in/ResultsDire.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Result Notice",
       "url": "https://bit.ly/3pA3Wgj"
     },
     {
-      "label": "Click Here",
+      "label": "Download Syllabus",
       "url": "http://164.100.181.233/document/Files/UP005/UploadNotices/2312141709134138_C.pdf"
     },
     {

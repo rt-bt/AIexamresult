@@ -13,38 +13,14 @@
     "Assistant Branch Officer : 19",
     "Data Entry Operator DEO : 05",
     "Stenographer : 07",
-    "Android Apps : Apple IOS Apps",
     "Download Marks Advt No 01/2025 & 02/2025 : Office Attendant | Personal Assistant",
     "Download Final Result (Advt No 02/2025) : LDC | DEO",
     "Download Joining Instruction (Advt No 02/2025 : LDC | DEO",
-    "Download LDC Result (Advt. No.02/2025) : Click Here",
-    "Download PA Final Result Notice (Advt. No. 02/2026) : Click Here",
-    "Download PA Final Result (Advt. No.02/2025) : Click Here",
-    "Download ASO Admit Card : Click Here",
-    "Download ASO Exam Date : Click Here",
     "Download Result : Stenographer  | DEO",
-    "Download Stenographer Admit Card : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Re Open Notice : Click Here",
-    "Download Date Extended Notice : Click Here",
-    "Download Notification : Click Here",
-    "Download Exam Notice : Click Here",
-    "Image Resizer, Resume CV Maker, JPG to PDF, Typing Test Practice and More : Sarkari Result Tools",
-    "Follow Sarkari Result Channel : Telegram | Sarkari Result WhatsApp",
     "Official Website : Bihar Vidhan Parishad Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Office Attendant",
       "url": "https://blcsrecruitment.com/loginscorecard-oa.aspx"
@@ -70,19 +46,19 @@
       "url": "https://vidhanparishad.bihar.gov.in/document/Recruitment/2026/DEO_Dv.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download LDC Result (Advt. No.02/2025)",
       "url": "https://vidhanparishad.bihar.gov.in/document/Recruitment/2026/ldc_pre.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PA Final Result Notice (Advt. No. 02/2026)",
       "url": "https://vidhanparishad.bihar.gov.in/document/Recruitment/2026/pa_dv.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PA Final Result (Advt. No.02/2025)",
       "url": "https://vidhanparishad.bihar.gov.in/document/Recruitment/2026/pa_final.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download ASO Admit Card",
       "url": "https://blcsrecruitment.com/aso-login.aspx"
     },
     {
@@ -94,35 +70,35 @@
       "url": "https://vidhanparishad.bihar.gov.in/document/Recruitment/2024/02_2024_13_01_2025.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download ASO Exam Date",
       "url": "https://blcsrecruitment.com/steno-admit-login.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Stenographer Admit Card",
       "url": "https://blcsrecruitment.com/admit-login-2024.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://www.biharvidhanparishad.gov.in//Recruitment%202024/02%20&%2003%20-%202024%20APK.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://blcsrecruitment.com/Advertisement-02.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.biharvidhanparishad.gov.in//Recruitment%202024/02-2024%20&%2003-2024%20Imp.%20Notice.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Open Notice",
       "url": "https://biharvidhanparishad.gov.in//Recruitment%202024/Noice_030424.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Date Extended Notice",
       "url": "https://biharvidhanparishad.gov.in//Recruitment%202024/02-2024.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://biharvidhanparishad.gov.in//Recruitment%202024/02-2024-EED.pdf"
     },
     {

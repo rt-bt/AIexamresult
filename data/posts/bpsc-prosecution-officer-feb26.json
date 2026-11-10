@@ -13,32 +13,21 @@
     "Prosecution Officer : 300",
     "Exam Name : UR",
     "Prosecution Officer under Home Department (Prosecution Directorate), Govt. of Bihar. : 129",
-    "Android Apps : Apple IOS Apps",
-    "Download Admit Card : Click Here",
-    "Download Exam Schedule : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
     "How to OTR Registration (Video Hindi) : Version I | Version II",
-    "SR PDF Portal and Remove Background : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://bpsconline.bihar.gov.in/candidate/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Schedule",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Examination-Program-132026-Prosecution-Officer-Pre-Exam_BPSC-20260702-w54e0n.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-132026-APO-Pre_BPSC-20260225-cjdpw3.pdf"
     },
     {

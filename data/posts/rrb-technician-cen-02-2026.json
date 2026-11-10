@@ -12,29 +12,14 @@
     "Post Name : Total Post",
     "Technician Grade 1 Signal : 323",
     "Technical Grade 3 Open Line : 6234",
-    "Android Apps : Apple IOS Apps",
     "Download Answer Key : Technician I | Technician III",
     "Download Admit Card : Technician I | Technician III",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Download FAQ Details : Click Here",
     "Download Old Syllabus : Technician I | Technician III",
-    "Sarkari Result PDF Tool Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RRB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
       "label": "Technician I",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/102593/W0Bq2R5HxK9c3BqWQc/login.html"
     },
@@ -51,11 +36,11 @@
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/102594/meI2OsGJezsPvhZrvT/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://rrbapply.gov.in/#/auth/home"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/FAQ_CEN_022026.pdf"
     },
     {
@@ -65,10 +50,6 @@
     {
       "label": "Technician III",
       "url": "https://tinyurl.com/4npzek95"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "RRB Official Website",

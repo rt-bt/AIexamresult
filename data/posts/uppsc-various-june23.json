@@ -35,61 +35,38 @@
     "READER KULLIYAT,S-11/05 : 01",
     "READER AMRAZ-E-JILD WA TAZEENIYAT,S-11/06 : 01",
     "LECTURER ARABIC,S-11/07 : 01",
-    "Android Apps : Apple IOS Apps",
-    "Check Exam City Details : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Download Exam Notice (Scientific Officer) : Click Here",
-    "Download Exam Notice (Unani Medical Officer) : Click Here",
-    "Download Exam Notice (Homoeopathic Residential Medical Officer) : Click Here",
-    "Download Admit Card (Dental Surgeon) : Click Here",
-    "Download Exam Notice (Dental Surgeon) : Click Here",
-    "Apply Online : Click Here",
     "Download Notification : English | Hindi",
-    "Photo Signature Joiner, Image Resizer, JPG to PDF, Age Calculator and More : Click Here",
-    "Pay Exam Fee : Click Here",
-    "Submit Final Form : Click Here",
-    "Update / Edit Form Details : Click Here",
-    "Join Our Telegram Page : Click Here",
     "For UPPSC OTR Registration : UPPSC OTR Registration",
     "Official Website : UPPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmzNJIRVKnDR0yp8H0q1cBz"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice (Scientific Officer)",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagnYcFEkQEqdrMngQLO+Cez8"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice (Unani Medical Officer)",
       "url": "https://uppsc.up.nic.in/CandidatePages/OTRAppForm/Applicant_OtrAuthentication.aspx?WEqGEem9m0+8Y4tNQqJiNYurmbKsjJR/fgSlThSTh6o=#no-back"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice (Homoeopathic Residential Medical Officer)",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnmopksIvDzSUzPFkmgKJo2"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card (Dental Surgeon)",
       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx"
     },
     {
@@ -101,19 +78,19 @@
       "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=548&flag=H&FID=755"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice (Dental Surgeon)",
       "url": "https://uppsc.up.nic.in/CandidatePages/InputPages/FeePayment_Online.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://uppsc.up.nic.in/CandidatePages/AppForm/ScannedSnapNSignature.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Photo Signature Joiner, Image Resizer, JPG to PDF, Age Calculator and More",
       "url": "https://uppsc.up.nic.in/CandidatePages/Modify/Can_login_app.aspx?NAVM98MxsqegVxf6UMUl4Cz4vewEqj8N"
     },
     {
-      "label": "Click Here",
+      "label": "Pay Exam Fee",
       "url": "https://t.me/sarkari"
     },
     {

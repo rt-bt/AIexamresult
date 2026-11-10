@@ -21,22 +21,6 @@
     "Male ST : 160 CMS",
     "Female UR, OBC, SC Candidate : 152 CMS",
     "Female ST : 147 CMS",
-    "Android Apps : Apple IOS Apps",
-    "Download Answer Key : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Admit Card Notice : Click Here",
-    "Download Exam City : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Mains Exam fee Payment : Click Here",
-    "Mains Exam Fee Payment Notice : Click Here",
-    "Download Eligibility Result : Click Here",
-    "How To Check Result (Hindi Video) : Watch Video",
-    "Download Eligibility Result Cutoff / Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Official Sarkari Result PDF Tool Portal | Remove Background : Sarkari Result Portal",
-    "Join Official Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website",
     "Post Name : Total Post",
     "Forest Guard / Wild Life Guard : 708",
@@ -51,64 +35,52 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://drive.google.com/file/d/1e6W2iZlR7t9tdaeD-6baWpGpEAorOZ1o/view?usp=sharing"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card Notice",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLVMJix89SvwOUZnDhCCcG45DKA0V6jiNI="
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City",
       "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?hTQ3HtYzRoCZChEGG4z8Dq1u5zf7Y0TTTU0lpjO5m+g="
     },
     {
-      "label": "Click Here",
+      "label": "Mains Exam fee Payment",
       "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
     },
     {
-      "label": "Click Here",
+      "label": "Mains Exam Fee Payment Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?17MVP3qHqPbMmHKS30JOo0lSJfT3dIGRZoutp+5vgqw="
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Result",
       "url": "https://upsssc.gov.in/ResultsDire.aspx"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Check Result (Hindi Video)",
       "url": "https://youtu.be/TUZ53m6pnDQ"
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Result Cutoff / Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?NKFfTFmNU3ZYEzU2TtYgSzXa3c8BQV4U9hzNT0OVY/M="
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsssc.gov.in//AllNotifications.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Syllabus",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?ss2XKF/cntZMY/QS8H1aTFqt7TVl91dOlzlMwUgIiWk="
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPSSSC Official Website",

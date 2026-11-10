@@ -13,22 +13,16 @@
     "Staff Nurse : 100",
     "Post Name : UR",
     "Staff Nurse : 40",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : GIMS Noida Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn3.digialm.com/EForms/configuredHtml/31586/101679/Index.html"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/klLi4B2MS7A"
     },
     {

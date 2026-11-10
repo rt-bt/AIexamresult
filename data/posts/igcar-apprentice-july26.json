@@ -30,21 +30,16 @@
     "Process Plant Operator : 12",
     "Post Name : UR",
     "Apprentice : 86",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : IGCAR Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://igcjrf.in/trade/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.igcar.gov.in/recruit/IGCAR_03_2026_Engagement_of_Trade_Apprentice_bilingual.pdf"
     },
     {

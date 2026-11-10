@@ -26,21 +26,16 @@
     "Instrumentation Technology : 05",
     "Automobile Engg. : 02",
     "Diploma in Commercial Practice : 70",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : ISRO Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://web.umang.gov.in/landing/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/July/URSC_Advt_for_Apprentice_July_2026_Blingual28072026.pdf"
     },
     {

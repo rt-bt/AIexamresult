@@ -22,35 +22,18 @@
     "800 Meters Race : 3 Min 45 Second",
     "Long Jump : 3.5 Meter",
     "Shot Put 7.26 Kg : 4.5 Meter",
-    "Android Apps : Apple IOS Apps",
-    "Download Marks : Click Here",
-    "Download Reserve List : Click Here",
-    "Download Interview Schedule : Click Here",
     "Download Result : Name Wise | Roll Wise",
-    "Download Admit Card : Click Here",
-    "Apply Online : Click Here",
     "Download Notification : UPSC CPF AC 2024 Notification",
-    "UPSC Name and Date on Photo Online Maker : Click Here",
-    "Image Resizer, JPG to PDF, Resume CV Maker and More Tools : Click Here",
-    "Join Our Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Marks",
       "url": "https://www.upsc.gov.in/sites/default/files/MksRcdCndt-CAPF-2024-Engl-131026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Reserve List",
       "url": "https://www.upsc.gov.in/sites/default/files/ReserveList-CAPF-2024-Engl-12062026.pdf"
     },
     {
@@ -62,11 +45,11 @@
       "url": "https://upsc.gov.in/sites/default/files/WR-CAPF-2024-Roll-Engl-240924.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Interview Schedule",
       "url": "https://upsconline.nic.in/eadmitcard/admitcard_capf_2024/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://upsconline.nic.in/upsc/OTRP/"
     },
     {
@@ -76,10 +59,6 @@
     {
       "label": "Telegram",
       "url": "https://t.me/sarkari"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPSC Official Website",

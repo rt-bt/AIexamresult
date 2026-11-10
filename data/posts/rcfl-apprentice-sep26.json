@@ -27,12 +27,6 @@
     "Electrician : 06",
     "Horticulture Assistant : 06",
     "Medical Laboratory Technician (Pathology) : 02",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To fill Form (Hindi Video) : Watch Video",
-    "Download Full Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RCFL Official Website",
     "Post Name : Total Post",
     "Accounts Executive : 50",
@@ -55,15 +49,15 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ors.rcfltd.com/3054/Position/APTREC-2026/ORS/index.php"
     },
     {
-      "label": "Watch Video",
+      "label": "How To fill Form (Hindi Video)",
       "url": "https://youtu.be/c1qpla5w7GE"
     },
     {
-      "label": "Click Here",
+      "label": "Download Full Notification",
       "url": "https://www.rcfltd.com/files/Apprentice%20Advt%202026-27(%20new).pdf"
     },
     {

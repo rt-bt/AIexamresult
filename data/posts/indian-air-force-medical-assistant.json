@@ -12,40 +12,29 @@
     "Post Name : Total Post",
     "Medical Assistant (For 10+2) : NA",
     "Medical Assistant (For Diploma/ B.Sc in Pharmacy) : NA",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Answer Key : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Check Exam City : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101431/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101431/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Check Exam City",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101431/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101431/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://iafrecruitment.edcil.co.in/airmen/pdfforms/Advt%20Airmen%20Med%20Asst%2002%20of%202027.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "Official Website",

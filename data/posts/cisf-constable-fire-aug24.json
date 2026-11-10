@@ -48,32 +48,18 @@
     "Tripura : 8",
     "Uttarakhand : 3",
     "West Bengal : 20",
-    "Android Apps : Apple IOS Apps",
-    "Download Exam Date : Click Here",
-    "Download Admit Card : Click Here",
-    "Download DV/PET/PST Exam Notice : Click Here",
     "Apply Online : Registration | Login",
     "Download Notification : English | Hindi",
-    "Join Our Sarkari Result Channel : Telegram | WhatsApp",
-    "Remove Background,  Photo Name & Date Maker,  PDF Compress, Split, PDF to JPG and More : Sarkari Result Tools",
     "Official Website : CISF Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Exam Date",
       "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=isH31AVEyZzxYvQHdQU0EaOks-tArw6q5ad_sRCnYSZeCksg6A9gwCHjYzkgBewFRRzfOl_yy9e1xe7M07S8782mJ1yGl7BjBjI86ceiUPw"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://cisfrectt.cisf.gov.in/ct_fire_2024/ct_fire_login.php"
     },
     {
@@ -87,10 +73,6 @@
     {
       "label": "Telegram",
       "url": "https://t.me/sarkari"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "CISF Official Website",

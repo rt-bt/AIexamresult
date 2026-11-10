@@ -50,12 +50,6 @@
     "ANMTC Bada Gaon Varanasi : 50",
     "ANMTC Cholapur, Varanasi : 50",
     "Total : 1800",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Selected Candidate List : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Official Website",
     "UP ANM Training College Name : Total Seats",
     "ANMTC Halwai ki Bagichi Mathura Road Agra : 50",
@@ -99,20 +93,16 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Selected Candidate List",
       "url": "https://training.dgmhup.in/NotificationUpload/16776-2026-Sep-14-19-1-9.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://training.dgmhup.in/Home/Index"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://training.dgmhup.in/ANM/Instrunctions"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "Official Website",

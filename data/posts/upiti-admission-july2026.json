@@ -33,12 +33,7 @@
     "Computer Hardware & Network Maintenance : 019",
     "COPA : 242",
     "Other Various Post : Course Wise",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
     "Download Allotment Result : Govt ITI | Private ITI",
-    "Apply Online : Click Here",
-    "Candidate Login : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UP ITI Official Website"
   ],
   "applicationFee": [],
@@ -52,20 +47,16 @@
       "url": "https://admissionscvtup.in/allotmentresult/General/FrmchkAllotedStudent_Private.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://admissionscvtup.in/apps/frmTraineeRegistration.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Candidate Login",
       "url": "https://scvtup.in/scvt2026/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://scvtup.in/scvt2026/"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UP ITI Official Website",

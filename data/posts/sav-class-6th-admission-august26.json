@@ -12,40 +12,29 @@
     "Class : Total Seat",
     "SAV 6th Admissions Boys : 60",
     "SAV 6th Admissions Girls : 60",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Dummy Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "Download Date Extended Notice : Click Here",
-    "Download Notification : Click Here",
-    "Download Declaration Form : Click Here",
-    "Join Sarkari Result Official Channel : Telegram | WhatsApp",
     "Official Website : SAV Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Dummy Admit Card",
       "url": "https://www.biharsimultala.com/login"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.biharsimultala.com/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Date Extended Notice",
       "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/vigyapti.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Declaration Form",
       "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/PRINCIPAL_DECLARATION_UPDATED.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "SAV Official Website",

@@ -17,32 +17,11 @@
     "05. Assistant Teacher JTC Grade : 02",
     "06. Assistant Teacher JTC Grade : 10",
     "07. Assistant Teacher JTC Grade : 02",
-    "Android Apps : Apple IOS Apps",
-    "Download Revised Answer Key : Click Here",
     "Download Answer Key : Notice | Question Paper with Answer Key",
-    "Download Admit Card : Click Here",
-    "Check Exam City Details : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Mains Exam Fee Payment : Click Here",
-    "Mains Exam Fee Payment Notice : Click Here",
-    "Download Eligibility Result : Click Here",
-    "Download Eligibility Result Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?lSxP8scDc9qDTBAeQ1JGei0wDhRk1oIWVCukmXikakg="
@@ -52,36 +31,32 @@
       "url": "https://drive.google.com/file/d/1dyH0Np0lhGTDt-cAZIP1Zo54dNsT-6fA/view"
     },
     {
-      "label": "Click Here",
+      "label": "Download Revised Answer Key",
       "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?+s1frZb10v+Ys9ZTixAjE8ONhoRXFdiNC7IfAEFBo84="
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
     },
     {
-      "label": "Click Here",
+      "label": "Mains Exam Fee Payment",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?A3uswTZow5EjlfDwISU2e5myP79IhD1BV2JNdUvznIc="
     },
     {
-      "label": "Click Here",
+      "label": "Mains Exam Fee Payment Notice",
       "url": "https://upsssc.gov.in//ResultsDire.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Result",
       "url": "https://upsssc.gov.in//AllNotifications.aspx"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPSSSC Official Website",

@@ -15,41 +15,29 @@
     "Post Name : UR",
     "Senior Personal Assistant : 43",
     "Personal Assistant : 00",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download PA Exam Date Notice : Click Here",
-    "Download SPA Exam Date Notice : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : DHC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download PA Exam Date Notice",
       "url": "https://delhihighcourt.nic.in/files/2026-10/recuritment/93-exams-nj.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download SPA Exam Date Notice",
       "url": "https://delhihighcourt.nic.in/files/2026-10/recuritment/92-exams-nj.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/33131/102306/Index.html"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/XnQKK_Eis7s"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://delhihighcourt.nic.in/files/2026-09/recuritment/vacancy_circular_for_spa.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "DHC Official Website",

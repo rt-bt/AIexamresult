@@ -13,21 +13,13 @@
     "Degree : ICAR AIEEA 2026 Course Name / Subject Names",
     "AIEEA PG 2026\nPost Graduate : Plant Biotechnology / Plant Science / Physical Science / Entomology and Nematology / Agronomy / Social Science / Statistical Science / Horticulture / Forestry / Agriculture and Engineering / Water Science and Technology / Home Science / Animal Bio Technology / Veterinary Science / Animal Science / Fisheries Science / Dairy Science / Dairy Technology / Food Science Technology / Agri Business Management.\nMore Eligibility Details Read the Notification",
     "AIEEA PHd (AICE-JRF/SRF (PHd) 2026 : Crop Sciences I, II and III / Horticulture / Veterinary and Animal Science I, II and III / Dairy Science / Dairy Technology and Food Technology / Agriculture Engineering and Technology / Home Science / Fishery Science / Natural Science Management I, II / Agriculture Economics and Agribusiness Management / Agriculture Extension / Agriculture Statistics",
-    "Android Apps : Apple IOS Apps",
     "Download Admit Card : ICAR PG | ICAR Phd",
-    "Check Exam City : Click Here",
-    "Exam City Notice : Click Here",
     "Apply Online : AIEEA PG | AICE JRF / SRF (PHd)",
     "Download Notification : AIEEA PG | JRF/SRF/Phd",
-    "Download Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : NTA ICAR Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "ICAR PG",
       "url": "https://examinationservices.nic.in/AdmitCardService/Admitcard/Login?enc=y4cMoXShddrjVCWgrykM85f7JaXFXY4HVEJI6IyyUic="
@@ -37,11 +29,11 @@
       "url": "https://examinationservices.nic.in/AdmitCardService/Admitcard/Login?enc=AmYZ8zzsbgyZ9MKSaC6VRPSwyrLg9951cO4jIYNOo4Y="
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City",
       "url": "https://examinationservices.nic.in/AdmitCard/AuthForAdvanceCity/Login?enc=DJ8reokIYhe/x0Hlb6GKa22d+HWHNLljWNkZICb2kqA="
     },
     {
-      "label": "Click Here",
+      "label": "Exam City Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/06/202606251784456312.pdf"
     },
     {

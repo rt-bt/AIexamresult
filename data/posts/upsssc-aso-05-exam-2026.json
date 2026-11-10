@@ -12,32 +12,20 @@
     "Post Name : Total Post",
     "Assistant Statistical Officer ASO : 1565",
     "Post Name : General (UR)",
-    "Android Apps : Apple IOS Apps",
-    "Download Eligibility Result : Click Here",
-    "Download Eligibility Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Date & Vacancy Increase Notice : Click Here",
-    "Download Notification : Click Here",
-    "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Eligibility Result",
       "url": "https://upsssc.gov.in/ResultsDire.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Notice",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?A3uswTZow5EA1PO/+v6KudeyA0bNx3QOrcANnMDQay4="
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsssc.gov.in//AllNotifications.aspx"
     },
     {

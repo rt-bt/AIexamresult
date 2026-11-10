@@ -13,51 +13,37 @@
     "Assistant Group C : 68",
     "Post Name : UR",
     "Assistant : 29",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Patna High Court Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1149/101044/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://patnahighcourt.gov.in/getfile/MTEwOTQ=-LpsYFTCEQbc="
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1149/101044/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://patnahighcourt.gov.in/getfile/MTEwNDY=-2tjBZpWo07o="
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1149/101044/Index.html"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/-sB-J4uC3aU"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/6/4003485314.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "Patna High Court Official Website",

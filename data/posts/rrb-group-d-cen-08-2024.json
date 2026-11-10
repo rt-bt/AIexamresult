@@ -28,10 +28,7 @@
     "CR : 1395",
     "Hajipur : ECR",
     "Secunderabad : SCR",
-    "Android Apps : Apple IOS Apps",
     "Download Score Card : Server I | Server II",
-    "How to Check Score Card (Video Hindi) : Click Here",
-    "How to Check Result (Video Hindi) : Click Here",
     "RRB Kolkata Group D Result : Result | Cutoff",
     "RRB Patna Group D Result : Result & Cutoff",
     "RRB Kolkata Group D Result : Result | Cutoff",
@@ -48,30 +45,10 @@
     "Download RRB Prayagraj Result : Result & Cutoff",
     "Download RRB Bhubaneshwar Result : Result | Cutoff",
     "More Zone Result : Coming Soon",
-    "Download Answer Key : Click Here",
-    "How to Check Answer Key (Video Hindi) : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Revised Exam Notice : Click Here",
-    "Check Exam City / Admit Card : Click Here",
-    "For Online Correction : Click Here",
-    "Apply Online : Click Here",
-    "Download Date Extension Notice : Click Here",
-    "Download CORRIGENDUM-1 Dt 03/02/2025 : Click Here",
-    "Download FAQ : Click Here",
-    "Download Notification : Click Here",
-    "Download Zone Wise Vacancy : Click Here",
-    "Download Post Parameters : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Image Resizer, Remove Background, Age Calcualtor and Other Tools : Sarkari Result Tools",
     "Official Website : Indian Railways Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Server I",
       "url": "https://rrb.digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=96410&orgId=33015"
@@ -81,7 +58,7 @@
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33015/96410/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Score Card (Video Hindi)",
       "url": "https://youtu.be/jpaI7rtCQXY"
     },
     {
@@ -153,23 +130,23 @@
       "url": "https://www.rrbchennai.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Result (Video Hindi)",
       "url": "https://tinyurl.com/ypm7vwva"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://rrbajmer.gov.in/Upload_PDF/Notice%20regarding%20revised%20exam%20schedule%20of%20CEN-08_2024%20(English)-639021211040091439.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Answer Key (Video Hindi)",
       "url": "https://www.rrbapply.gov.in/#/auth/home"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://www.rrbguwahati.gov.in/documents/Notice%20to%20CCAAs%20CEN%2008_2024%20Hindi.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "http://www.rrbahmedabad.gov.in/images/Corrigendum_CEN_02_2018.pdf"
     },
     {

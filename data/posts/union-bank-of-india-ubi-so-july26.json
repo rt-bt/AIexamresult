@@ -17,31 +17,24 @@
     "Deputy General Manager : 07",
     "Post Name : UR",
     "Specialist Officer (SO) Various Post : 170",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "How to fill (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UBI Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/ubijul26/"
     },
     {
-      "label": "Watch Video",
+      "label": "How to fill (Hindi Video)",
       "url": "https://youtu.be/MmjInSfZDc0"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.unionbankofindia.bank.in/pdf/union-bank-recruitment-project-2026-27.pdf"
     },
     {

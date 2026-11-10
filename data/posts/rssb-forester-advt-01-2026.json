@@ -11,36 +11,24 @@
     "Important Dates\n\nApplication Begin : 06/01/2026\nLast Date for Apply Online :11/02/2026\nLast Date Pay Exam Fee :11/02/2026\nExam Date : 28/06/2026\nExam City Available : 22/06/2026\nAdmit Card Available : 24/06/2026 : Application Fee\n\nGeneral / OBC: 600/-\nOBC NCL / SC / ST : 400/-\nCorrection Charges : 300/-\nNote: This fee is for one time registration, now after paying the OTR fee once, the candidate will not have to pay the application fee again and again.\nPay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking",
     "Post Name : Total Post",
     "RSSB Forester : TSP : 46 Post\nNon TSP : 213 Post\nTotal 259 Post",
-    "Android Apps : Apple IOS Apps",
-    "Check Exam City : Link will be Activate 22/06/2026",
-    "Download Exam City / Admit Card Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Date Extended Notice : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tool Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Check Exam City : Link will be Activate 22/06/2026"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Link will be Activate 22/06/2026",
       "url": "https://sso.rajasthan.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City",
       "url": "https://rssb.rajasthan.gov.in/storage/news_item/1770123321.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City / Admit Card Notice",
       "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1767617460.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://rssb.rajasthan.gov.in/"
     }
   ],

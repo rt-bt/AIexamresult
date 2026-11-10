@@ -19,33 +19,19 @@
     "Reader (Upacharya) : 32",
     "Professor (Acharya) : 03",
     "Professor Arabic : 01",
-    "Android Apps : Apple IOS Apps",
-    "Download Result : Click Here",
-    "Apply Online : Click Here",
     "Download Notification : English | Hindi",
-    "Download Short Notification : Click Here",
-    "Remove Photo Background, PDF Compress, Photo Signature Joiner, Image Resizer, JPG to PDF, Age Calculator and More : Click Here",
     "UPPSC DashBoard Login : UPPSC OTR DashBoard",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "For UPPSC OTR Registration : UPPSC OTR Registration",
     "Official Website : UPPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmNKfqXmoSUnj3RSz4YcAsN"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx"
     },
     {
@@ -55,10 +41,6 @@
     {
       "label": "Telegram",
       "url": "https://t.me/sarkari"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPPSC Official Website",

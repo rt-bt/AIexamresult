@@ -51,11 +51,6 @@
     "TELANGANA : 18",
     "TRIPURA : 01",
     "WEST BENGAL : 20",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : NIACL Official Website",
     "State Name : Total Post",
     "UTTAR PRADESH : 24",
@@ -98,7 +93,7 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://beep.bfsissc.com/candidate_login"
     },
     {

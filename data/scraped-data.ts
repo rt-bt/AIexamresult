@@ -2,6 +2,14 @@
 export const scrapedData = {
   "results": [
     {
+      "title": "DRDO CEPTAM-11 Tier-II Result 2026",
+      "url": "/post/drdo-ceptam-11-2026",
+      "category": "results",
+      "slug": "drdo-ceptam-11-2026",
+      "publishedDate": "2026-11-09T18:05:46+05:30",
+      "publishedAt": "2026-11-09T12:35:46.000Z"
+    },
+    {
       "title": "UPSSSC BCG Technician Result 2026",
       "url": "/post/upsssc-bcg-technician-2024",
       "category": "results",
@@ -138,14 +146,6 @@ export const scrapedData = {
       "publishedAt": "2026-10-30T13:42:20.000Z"
     },
     {
-      "title": "Bihar BPSC AES Result 2026",
-      "url": "/post/bihar-bpsc-aes-2025",
-      "category": "results",
-      "slug": "bihar-bpsc-aes-2025",
-      "publishedDate": "2026-10-30T17:51:56+05:30",
-      "publishedAt": "2026-10-30T12:21:56.000Z"
-    },
-    {
       "title": "Railway RRB ALP CEN 01/2025 CBAT Exam City Details 2026",
       "url": "/post/railway-rrb-alp-advt-01-2025",
       "category": "results",
@@ -194,14 +194,6 @@ export const scrapedData = {
       "publishedAt": "2026-10-31T05:51:24.000Z"
     },
     {
-      "title": "CISF Constable Tradesmen Exam Date 2026",
-      "url": "/post/cisf-constable-tradesmen-2025",
-      "category": "results",
-      "slug": "cisf-constable-tradesmen-2025",
-      "publishedDate": "2026-10-27T16:19:20+05:30",
-      "publishedAt": "2026-10-27T10:49:20.000Z"
-    },
-    {
       "title": "ISRO ICRB Assistant, UDC, JPA, Stenographer Final Answer Key 2026",
       "url": "/post/isro-assistant-udc-jpa-stenographer-2026",
       "category": "results",
@@ -232,6 +224,22 @@ export const scrapedData = {
       "slug": "bihar-bpsc-auditor-2026",
       "publishedDate": "2026-10-29T11:58:49+05:30",
       "publishedAt": "2026-10-29T06:28:49.000Z"
+    },
+    {
+      "title": "Bihar BPSC AES Result 2026",
+      "url": "/post/bihar-bpsc-aes-2025",
+      "category": "results",
+      "slug": "bihar-bpsc-aes-2025",
+      "publishedDate": "2026-10-30T17:51:56+05:30",
+      "publishedAt": "2026-10-30T12:21:56.000Z"
+    },
+    {
+      "title": "CISF Constable Tradesmen Exam Date 2026",
+      "url": "/post/cisf-constable-tradesmen-2025",
+      "category": "results",
+      "slug": "cisf-constable-tradesmen-2025",
+      "publishedDate": "2026-10-27T16:19:20+05:30",
+      "publishedAt": "2026-10-27T10:49:20.000Z"
     },
     {
       "title": "UPSSSC Stenographer 09/2023 Documents Upload 2026",
@@ -2802,14 +2810,6 @@ export const scrapedData = {
       "publishedAt": "2026-06-18T18:30:00.000Z"
     },
     {
-      "title": "DRDO CEPTAM-11 Tier-II Answer Key 2026",
-      "url": "/post/drdo-ceptam-11-2026",
-      "category": "results",
-      "slug": "drdo-ceptam-11-2026",
-      "publishedDate": "18 June 2026",
-      "publishedAt": "2026-06-18T08:54:22.000Z"
-    },
-    {
       "title": "DRDO CEPTAM 11 Recruitment 2025 Download Syllabus / Pattern, Tier II Answer Key",
       "url": "/post/drdo-ceptam-11",
       "category": "results",
@@ -4260,6 +4260,14 @@ export const scrapedData = {
   ],
   "admitCards": [
     {
+      "title": "IBPS RRB XV 15th Officer Scale-I Pre Admit Card 2026",
+      "url": "/post/ibps-rrb-15th-2026",
+      "category": "admitCards",
+      "slug": "ibps-rrb-15th-2026",
+      "publishedDate": "2026-11-09T18:19:43+05:30",
+      "publishedAt": "2026-11-09T12:49:43.000Z"
+    },
+    {
       "title": "UKPSC Upper PCS Admit Card Notice 2026",
       "url": "/post/ukpsc-upper-pcs-2026",
       "category": "admitCards",
@@ -4316,20 +4324,20 @@ export const scrapedData = {
       "publishedAt": "2026-10-31T06:06:50.000Z"
     },
     {
-      "title": "NVS Class 6 Admission Admit Card 2027",
-      "url": "/post/nvs-class-6-admission-2027-28",
-      "category": "admitCards",
-      "slug": "nvs-class-6-admission-2027-28",
-      "publishedDate": "2026-10-28T17:56:07+05:30",
-      "publishedAt": "2026-10-28T12:26:07.000Z"
-    },
-    {
       "title": "CIPET Admit Card 2025",
       "url": "/post/cipet-admit-card-2025",
       "category": "admitCards",
       "slug": "cipet-admit-card-2025",
       "publishedDate": "2025-06-10T16:29:09+05:30",
       "publishedAt": "2025-06-10T10:59:09.000Z"
+    },
+    {
+      "title": "NVS Class 6 Admission Admit Card 2027",
+      "url": "/post/nvs-class-6-admission-2027-28",
+      "category": "admitCards",
+      "slug": "nvs-class-6-admission-2027-28",
+      "publishedDate": "2026-10-28T17:56:07+05:30",
+      "publishedAt": "2026-10-28T12:26:07.000Z"
     },
     {
       "title": "CISF Constable Fire Exam Date 2026",
@@ -5536,11 +5544,27 @@ export const scrapedData = {
       "url": "https://www.sarkariresult.com/ssc/ssc-cgl-2026/",
       "category": "admitCards",
       "slug": "ssc-cgl-2026",
-      "publishedDate": "2026-11-04T17:52:22+05:30",
+      "publishedDate": "04 November 2026",
       "publishedAt": "2026-11-04T12:22:22.000Z"
     }
   ],
   "latestJobs": [
+    {
+      "title": "Supreme Court SCI Junior Court Assistant Exam City Details 2026",
+      "url": "/post/supreme-court-sci-junior-court-assistant-2026",
+      "category": "latestJobs",
+      "slug": "supreme-court-sci-junior-court-assistant-2026",
+      "publishedDate": "2026-11-09T18:12:55+05:30",
+      "publishedAt": "2026-11-09T12:42:55.000Z"
+    },
+    {
+      "title": "UPESSC UP Assistant Professor Exam City Details 2026",
+      "url": "/post/upessc-up-assistant-professor-2026",
+      "category": "latestJobs",
+      "slug": "upessc-up-assistant-professor-2026",
+      "publishedDate": "2026-11-09T18:09:27+05:30",
+      "publishedAt": "2026-11-09T12:39:27.000Z"
+    },
     {
       "title": "Allahabad High Court Private Secretary Exam City Details 2026",
       "url": "/post/allahabad-high-court-private-secretary-grade-1-2026",
@@ -5558,12 +5582,12 @@ export const scrapedData = {
       "publishedAt": "2026-11-06T10:07:54.000Z"
     },
     {
-      "title": "RRVUNL JE / Other Posts Exam Date 2026",
-      "url": "/post/rrvunl-je-junior-assistant-2026",
+      "title": "ISRO SDSC SHAR Various Post Online Form 2026 – Last Date",
+      "url": "/post/isro-sdsc-shar-various-post-2026",
       "category": "latestJobs",
-      "slug": "rrvunl-je-junior-assistant-2026",
-      "publishedDate": "2026-10-29T20:11:25+05:30",
-      "publishedAt": "2026-10-29T14:41:25.000Z"
+      "slug": "isro-sdsc-shar-various-post-2026",
+      "publishedDate": "2026-11-09T12:29:04+05:30",
+      "publishedAt": "2026-11-09T06:59:04.000Z"
     },
     {
       "title": "RRB NTPC 10+2 UG Level 07/2026 Online Form 2026",
@@ -5716,14 +5740,6 @@ export const scrapedData = {
       "slug": "railway-rrc-cr-apprentice-nov-2026",
       "publishedDate": "2026-11-04T16:10:56+05:30",
       "publishedAt": "2026-11-04T10:40:56.000Z"
-    },
-    {
-      "title": "Semi Conductor SCL Various Post Online Form 2026",
-      "url": "/post/semi-conductor-scl-various-post-2026",
-      "category": "latestJobs",
-      "slug": "semi-conductor-scl-various-post-2026",
-      "publishedDate": "2026-11-03T15:12:00+05:30",
-      "publishedAt": "2026-11-03T09:42:00.000Z"
     },
     {
       "title": "NTA CSIR UGC NET December Online Form 2026",
@@ -5990,6 +6006,14 @@ export const scrapedData = {
       "publishedAt": "2026-10-24T08:39:49.000Z"
     },
     {
+      "title": "Semi Conductor SCL Various Post Online Form 2026",
+      "url": "/post/semi-conductor-scl-various-post-2026",
+      "category": "latestJobs",
+      "slug": "semi-conductor-scl-various-post-2026",
+      "publishedDate": "2026-11-03T15:12:00+05:30",
+      "publishedAt": "2026-11-03T09:42:00.000Z"
+    },
+    {
       "title": "UPSSSC Junior Engineer JE Mechanical Online Form 2026",
       "url": "/post/upsssc-junior-engineer-je-mechanical-2026",
       "category": "latestJobs",
@@ -6118,14 +6142,6 @@ export const scrapedData = {
       "publishedAt": "2026-10-22T06:50:31.000Z"
     },
     {
-      "title": "ISRO SDSC SHAR Various Post Online Form 2026",
-      "url": "/post/isro-sdsc-shar-various-post-2026",
-      "category": "latestJobs",
-      "slug": "isro-sdsc-shar-various-post-2026",
-      "publishedDate": "2026-10-21T14:35:00+05:30",
-      "publishedAt": "2026-10-21T09:05:00.000Z"
-    },
-    {
       "title": "Supreme Court SPA Online Form 2026",
       "url": "/post/supreme-court-spa-2026",
       "category": "latestJobs",
@@ -6164,14 +6180,6 @@ export const scrapedData = {
       "slug": "dsssb-sweeper-chowkidar-2026",
       "publishedDate": "2026-10-13T14:43:59+05:30",
       "publishedAt": "2026-10-13T09:13:59.000Z"
-    },
-    {
-      "title": "IBPS RRB XV 15th Scale-I, II, III Correction Form 2026",
-      "url": "/post/ibps-rrb-15th-2026",
-      "category": "latestJobs",
-      "slug": "ibps-rrb-15th-2026",
-      "publishedDate": "2026-10-06T17:40:49+05:30",
-      "publishedAt": "2026-10-06T12:10:49.000Z"
     },
     {
       "title": "ITBP Head Constable (Education & Stress Counsellor) Online Form 2026",
@@ -6590,20 +6598,20 @@ export const scrapedData = {
       "publishedAt": "2025-02-08T08:00:57.000Z"
     },
     {
+      "title": "RRVUNL JE / Other Posts Exam Date 2026",
+      "url": "/post/rrvunl-je-junior-assistant-2026",
+      "category": "latestJobs",
+      "slug": "rrvunl-je-junior-assistant-2026",
+      "publishedDate": "2026-10-29T20:11:25+05:30",
+      "publishedAt": "2026-10-29T14:41:25.000Z"
+    },
+    {
       "title": "UPSSSC Regional Youth Welfare Officer Online Form 2026 – Last Date",
       "url": "/post/upsssc-regional-youth-welfare-officer-2026",
       "category": "latestJobs",
       "slug": "upsssc-regional-youth-welfare-officer-2026",
       "publishedDate": "2026-11-06T17:42:12+05:30",
       "publishedAt": "2026-11-06T12:12:12.000Z"
-    },
-    {
-      "title": "Supreme Court SCI Junior Court Assistant Online Form 2026 – Last Date",
-      "url": "/post/supreme-court-sci-junior-court-assistant-2026",
-      "category": "latestJobs",
-      "slug": "supreme-court-sci-junior-court-assistant-2026",
-      "publishedDate": "2026-10-28T11:02:55+05:30",
-      "publishedAt": "2026-10-28T05:32:55.000Z"
     },
     {
       "title": "NICL Administrative Officers AO Online Form 2026 – Last Date",
@@ -6980,14 +6988,6 @@ export const scrapedData = {
       "slug": "ssc-chsl-2026",
       "publishedDate": "2026-10-07T18:03:38+05:30",
       "publishedAt": "2026-10-07T12:33:38.000Z"
-    },
-    {
-      "title": "UPESSC UP Assistant Professor Online Form 2026 – Last Date",
-      "url": "/post/upessc-up-assistant-professor-2026",
-      "category": "latestJobs",
-      "slug": "upessc-up-assistant-professor-2026",
-      "publishedDate": "2026-10-07T10:17:26+05:30",
-      "publishedAt": "2026-10-07T04:47:26.000Z"
     },
     {
       "title": "UPSSSC Junior Engineer JE Agriculture Online Form 2026 – Last Date",
@@ -9550,6 +9550,22 @@ export const scrapedData = {
       "publishedAt": "2026-11-04T18:30:00.000Z"
     },
     {
+      "title": "RRC Mumbai CR Apprentices Online Form 2026",
+      "url": "https://www.sarkariresult.com/2026/rrc-mumbai-cr-apprentices-nov26/",
+      "category": "latestJobs",
+      "slug": "rrc-mumbai-cr-apprentices-nov26",
+      "publishedDate": "9 November 2026",
+      "publishedAt": "2026-11-08T18:30:00.000Z"
+    },
+    {
+      "title": "UPESSC UP Primary Teacher (Super TET) Online Form 2026 | Date Extended",
+      "url": "https://www.sarkariresult.com/2026/upessc-up-primary-teacher-05-2026/",
+      "category": "latestJobs",
+      "slug": "upessc-up-primary-teacher-05-2026",
+      "publishedDate": "17 September 2026",
+      "publishedAt": "2026-09-16T18:30:00.000Z"
+    },
+    {
       "title": "Indian Bank Apprentice Online Form 2026",
       "url": "https://www.sarkariresult.com/2026/indian-bank-apprentice-nov-26/",
       "category": "latestJobs",
@@ -9604,14 +9620,6 @@ export const scrapedData = {
       "slug": "up-anganwadi-worker",
       "publishedDate": "22 June 2026",
       "publishedAt": "2026-06-21T18:30:00.000Z"
-    },
-    {
-      "title": "UPESSC UP Primary Teacher (Super TET) Correction / Edit Form 2026",
-      "url": "https://www.sarkariresult.com/2026/upessc-up-primary-teacher-05-2026/",
-      "category": "latestJobs",
-      "slug": "upessc-up-primary-teacher-05-2026",
-      "publishedDate": "17 September 2026",
-      "publishedAt": "2026-09-16T18:30:00.000Z"
     },
     {
       "title": "National Insurance NICL Graduate Apprentice Online Form 2026",
@@ -9788,14 +9796,6 @@ export const scrapedData = {
       "slug": "upessc-up-principal-08-2026",
       "publishedDate": "4 November 2026",
       "publishedAt": "2026-11-03T18:30:00.000Z"
-    },
-    {
-      "title": "NWR RRC Jaipur Apprentices Online Form 2026",
-      "url": "https://www.sarkariresult.com/2026/nwr-rrc-jaipur-apprentices-04-2026/",
-      "category": "latestJobs",
-      "slug": "nwr-rrc-jaipur-apprentices-04-2026",
-      "publishedDate": "22 October 2026",
-      "publishedAt": "2026-10-21T18:30:00.000Z"
     }
   ],
   "answerKeys": [
@@ -9804,7 +9804,7 @@ export const scrapedData = {
       "url": "/post/ssc-cgl-2026",
       "category": "answerKeys",
       "slug": "ssc-cgl-2026",
-      "publishedDate": "2026-11-04T17:52:22+05:30",
+      "publishedDate": "04 November 2026",
       "publishedAt": "2026-11-04T12:22:22.000Z"
     },
     {
@@ -12928,8 +12928,8 @@ export const scrapedData = {
       "lastDate": "30 September 2026"
     },
     "drdo-ceptam-11-2026": {
-      "publishedDate": "18 June 2026",
-      "publishedAt": "2026-06-18T08:54:22.000Z",
+      "publishedDate": "2026-11-09T18:05:46+05:30",
+      "publishedAt": "2026-11-09T12:35:46.000Z",
       "lastDate": "11 January 2026"
     },
     "drdo-ceptam-11": {
@@ -13353,8 +13353,8 @@ export const scrapedData = {
       "lastDate": "01/07/2026\nLast Date for Apply Online : 21/07/2026\nPay Exam Fee Last Date : 21/07/2026\nCorrection Date : As per Schedule\nIBPS PO Pre Exam Date : August 2026\nPre Admit Card Available : Before Exam\nPre Result Available : September 2026\nIBPS PO Mains Exam Date : October 2026\nIBPS PO Mains Result Available : November 2026 : Application Fee\n\nGeneral / EWS / OBC : 850/-\nSC / ST / PH : 175/-\nPay the Exam Fee Through Online / Offline Fee Mode Only"
     },
     "ibps-rrb-15th-2026": {
-      "publishedDate": "2026-10-06T17:40:49+05:30",
-      "publishedAt": "2026-10-06T12:10:49.000Z",
+      "publishedDate": "2026-11-09T18:19:43+05:30",
+      "publishedAt": "2026-11-09T12:49:43.000Z",
       "lastDate": "27 September 2026"
     },
     "ibps-rrb-15th-august26": {
@@ -16690,8 +16690,8 @@ export const scrapedData = {
       "lastDate": "04 November 2026"
     },
     "upessc-up-assistant-professor-2026": {
-      "publishedDate": "2026-10-07T10:17:26+05:30",
-      "publishedAt": "2026-10-07T04:47:26.000Z",
+      "publishedDate": "2026-11-09T18:09:27+05:30",
+      "publishedAt": "2026-11-09T12:39:27.000Z",
       "lastDate": "07 October 2026"
     },
     "upessc-up-pgt-teacher-sept26": {
@@ -16702,7 +16702,7 @@ export const scrapedData = {
     "upessc-up-primary-teacher-05-2026": {
       "publishedDate": "17 September 2026",
       "publishedAt": "2026-09-16T18:30:00.000Z",
-      "lastDate": "Important Dates\n\nApplication Begin : 16/09/2026\nLast Date for Registration : 04/11/2026\nPay Exam Fee Last Date :04/11/2026 \nLast Date Correction :07/11/2026\nUPESSC Primary Teacher Exam Date : 03-04 December 2026\nExam City Available : Before Exam\nAdmit Card Available :Before Exam\nAnswer Key Available : As Per Schedule\nResult Declared :As Per Schedule : Application Fee\n\nGeneral / OBC / EWS: 1000/-\nSC / ST : 500/-\nPH (Divyang) : 300/-\nPay the Examination Fee Debit Card, Credit Card, Net Banking, UPI Fee Mode Only."
+      "lastDate": "Important Dates\n\nApplication Begin : 16/09/2026\nLast Date for Registration : 11/11/2026\nPay Exam Fee Last Date :11/11/2026 \nLast Date Correction :13/11/2026\nUPESSC Primary Teacher Exam Date : 03-04 December 2026\nExam City Available : Before Exam\nAdmit Card Available :Before Exam\nAnswer Key Available : As Per Schedule\nResult Declared :As Per Schedule : Application Fee\n\nGeneral / OBC / EWS: 1000/-\nSC / ST : 500/-\nPH (Divyang) : 300/-\nPay the Examination Fee Debit Card, Credit Card, Net Banking, UPI Fee Mode Only."
     },
     "upessc-up-principal-2026": {
       "publishedDate": "2026-10-13T16:53:29+05:30",
@@ -17678,7 +17678,7 @@ export const scrapedData = {
       "lastDate": "03 July 2026"
     },
     "ssc-cgl-2026": {
-      "publishedDate": "2026-11-04T17:52:22+05:30",
+      "publishedDate": "04 November 2026",
       "publishedAt": "2026-11-04T12:22:22.000Z",
       "lastDate": "Important Dates\n\nApplication Begin : 21/05/2026\nLast Date for Apply Online : 25/06/2026  upto 11 PM Only\n\nOnline Fee Payment Last Date :  26/06/2026\nCorrection Date : 01-07 July 2026\nExam Date Tier I :  30 September to 30 October 2026\nAnswer Key Available : 04/11/2026\nExam Date Tier II : December 2026 : Application Fee\n\nGeneral / OBC / EWS: 100/-\nSC / ST / PH : 0/- (Nil)\nAll Category Female : 0/- (Exempted)\nCorrection Fee First Time : 200/-\nCorrection Fee Second Time : 500/-\nPay the Examination Fee Through Debit Card, Credit Card, Net Banking, UPI Fee Mode Only."
     },
@@ -17848,8 +17848,8 @@ export const scrapedData = {
       "lastDate": "22 November 2026"
     },
     "supreme-court-sci-junior-court-assistant-2026": {
-      "publishedDate": "2026-10-28T11:02:55+05:30",
-      "publishedAt": "2026-10-28T05:32:55.000Z",
+      "publishedDate": "2026-11-09T18:12:55+05:30",
+      "publishedAt": "2026-11-09T12:42:55.000Z",
       "lastDate": "28 October 2026"
     },
     "upsssc-regional-youth-welfare-officer-2026": {
@@ -18132,8 +18132,8 @@ export const scrapedData = {
       "lastDate": "23 September 2025"
     },
     "isro-sdsc-shar-various-post-2026": {
-      "publishedDate": "2026-10-21T14:35:00+05:30",
-      "publishedAt": "2026-10-21T09:05:00.000Z",
+      "publishedDate": "2026-11-09T12:29:04+05:30",
+      "publishedAt": "2026-11-09T06:59:04.000Z",
       "lastDate": "09 November 2026"
     },
     "sci-court-master-2026": {
@@ -18764,12 +18764,17 @@ export const scrapedData = {
       "lastDate": "Important Dates\n\nApplication Begin : 07/11/2026\nLast Date for Apply Online : 06/12/2026\nLast Date Pay Exam Fee : 06/12/2026\nExam City Available : As Per Schedule \nAdmit Card Available : As Per Schedule : Application Fee\n\nFor Junior Secretariat Assistant\nGeneral / BC / Other State : 600/-\nSC / ST / PH : 150/-\nFemale Candidate (Bihar Dom.) : 150/-\nFor Office Attendant \nGeneral / BC / Other State : 400/-\nSC / ST / PH : 100/-\nFemale Candidate (Bihar Dom.) : 100/-\nPay the Exam Fee Through Online / Offline Fee Mode Only",
       "publishedDate": "7 November 2026",
       "publishedAt": "2026-11-06T18:30:00.000Z"
+    },
+    "rrc-mumbai-cr-apprentices-nov26": {
+      "lastDate": "Important Dates\n\nApplication Begin : 03/11/2026\nLast Date for Apply Online : 02/12/2026\n\nPay Exam Fee Last Date : 02/12/2026\nMerit List : As Per Schedule : Application Fee\n\nGen / OBC / EWS: 100/-\nSC / ST / PH : 0/-\nAll Category Female : 0/-\nPay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking",
+      "publishedDate": "9 November 2026",
+      "publishedAt": "2026-11-08T18:30:00.000Z"
     }
   },
-  "fetchedAt": "2026-11-08T03:27:22.928Z",
+  "fetchedAt": "2026-11-10T02:58:00.017Z",
   "seo": {
-    "lastOptimized": "2026-11-08T03:27:33.701Z",
-    "totalPosts": 1450,
+    "lastOptimized": "2026-11-10T02:58:09.748Z",
+    "totalPosts": 1451,
     "websiteName": "All India Exam Result",
     "websiteUrl": "https://www.aiexamresult.com",
     "description": "Sarkari Result 2026 - Get fastest government job alerts, sarkari naukri, exam results, admit cards & answer keys. SSC, UPSC, Railway, Banking, UP, Bihar & all India exams."

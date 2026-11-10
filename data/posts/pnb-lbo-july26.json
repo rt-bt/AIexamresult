@@ -29,12 +29,6 @@
     "Nagaland : English",
     "Sikkim : Nepali / Sikkimese",
     "Tripura : Bengali / Kokborok",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To fill (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : PNB Official Website",
     "State Name : Local Language",
     "Andhra Pradesh : Telugu",
@@ -57,11 +51,11 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/pnbjul26/"
     },
     {
-      "label": "Watch Video",
+      "label": "How To fill (Hindi Video)",
       "url": "https://youtu.be/Ze9McpEfXAc"
     },
     {

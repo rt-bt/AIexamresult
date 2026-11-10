@@ -27,20 +27,6 @@
     "Department of Telecommunication (DoT) : Junior Engineer JE (Telecom)",
     "India Meteorological Department : Scientific Assistant",
     "Ministry of Fisheries, Animal Husbandry and Dairying : Civil",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Admit Card : Click Here",
-    "Check Exam City Details : Click Here",
-    "How To Check Exam City / Download Admit Card (Hindi Video) : Watch Video",
-    "Exam Date Change Notice : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "How to SSC OTR Registration (Video Hindi) : Click Here",
-    "Download Paper I & II Exam Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : SSC Official Website",
     "Post Name : Total Post",
     "Junior Engineer JE : 1748",
@@ -62,48 +48,44 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Check Exam City / Download Admit Card (Hindi Video)",
       "url": "https://youtu.be/oukcOswlelQ"
     },
     {
-      "label": "Click Here",
+      "label": "Exam Date Change Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_2026_City_Live_Notice_23102026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/f5J9qF-UIyI"
     },
     {
-      "label": "Click Here",
+      "label": "How to SSC OTR Registration (Video Hindi)",
       "url": "https://www.youtube.com/watch?v=OPXf8VSOfJ0&pp=0gcJCRoMAYcqIYzv"
     },
     {
-      "label": "Click Here",
+      "label": "Download Paper I & II Exam Syllabus",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_16092026.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "SSC Official Website",

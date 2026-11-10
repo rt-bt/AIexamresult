@@ -17,41 +17,29 @@
     "Sub Inspector (Photo) : 09",
     "Sub Inspector Q.D : 04",
     "Sub Inspector (Finger Print) : 22",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Admit Card : Click Here",
-    "For Correction / Edit Form : Click Here",
-    "Apply Online : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : MPESB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://esb.mp.gov.in/tacs/tac_2026/SUBEDAR_SI_RES_TAC26/default_tac.htm"
     },
     {
-      "label": "Click Here",
+      "label": "For Correction / Edit Form",
       "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Syllabus",
       "url": "https://tinyurl.com/2zrr2r42"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "MPESB Official Website",

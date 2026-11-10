@@ -12,47 +12,32 @@
     "Post Name : Total Post",
     "UPPSC Computer Assistant : 13 Post",
     "Post Name : General",
-    "UPPSC Computer Assistant : 09",
-    "Android Apps : Apple IOS Apps",
-    "Download Typing Test Notice : Click Here",
-    "Download Result : Click Here",
-    "Download Typing Test Font Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tools Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "UPPSC Computer Assistant : 09"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Typing Test Notice",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBaglP18XMjN55aAuIUbNnJ7zY"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwSQYkf+nQHOxVHqarJ6HeQiTnUR8nZdQckmDNYNqbuqSfKmslFfasrmBHpjXmWMetAeQgPIYPLl+3GiT+F6+2VvJCO7ZleY2NuxV53b5+edCw2ivRG+HZWck81A5Z9e4kWXZs8jlN8nzg=="
     },
     {
-      "label": "Click Here",
+      "label": "Download Typing Test Font Notice",
       "url": "https://tinyurl.com/26ufrdzs"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://tinyurl.com/zu4y6299"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://uppsc.up.nic.in/"
     }
   ],

@@ -13,39 +13,16 @@
     "Railway RRB Section Controller Post : 368 Post",
     "Post Name : General",
     "Railway RRB Section Controller : 174",
-    "Android Apps : Apple IOS Apps",
-    "Download CBAT Score Card : Click Here",
-    "Download CBAT Admit Card : Click Here",
-    "Download Score Card / Result : Click Here",
     "Download Bilaspur Result : Result\nCut Off",
     "Download Patna Result : Result with Cut Off",
     "Download Ahmedabad Result : Result with Cut Off",
     "Download Bhopal Result : Result\nCut Off",
-    "Download Mumbai Result : Result with Cut Off",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Check Exam City Details : Click Here",
-    "For Mocktest Practice : Click Here",
-    "Download Exam Notice : Click Here",
-    "Application Status : Click Here",
-    "Download Status Notice : Click Here",
-    "Apply Online : Click Here",
-    "RRB Wise Vacancy : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tools Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Download Mumbai Result : Result with Cut Off"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download CBAT Score Card",
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97801/login.html"
     },
     {
@@ -77,43 +54,43 @@
       "url": "https://rrbmumbai.gov.in/newpdf/Section%20Controller%20DV%20Result%20CEN%2004-2025%20(2).pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download CBAT Admit Card",
       "url": "https://www.rrbpatna.gov.in/pdf/SC_OBJECTION%20TRACKER%20_ENG%20NOTICE_25.02.2026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Score Card / Result",
       "url": "https://cdn4.digialm.com//OnlineAssessment/index.html?33128@@M212"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/English_Notice_SC_23122025.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://www.rrbapply.gov.in/#/auth/home"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://www.rrbthiruvananthapuram.gov.in/assets/pdf/SECTION_CONTROLLER_APPLICATION_STATUS_ENGLISH_NOTICE.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://www.rrbapply.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "For Mocktest Practice",
       "url": "https://tinyurl.com/4j5dpxje"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://tinyurl.com/5n847xm9"
     },
     {
-      "label": "Click Here",
+      "label": "Application Status",
       "url": "https://tinyurl.com/3m6drfmr"
     },
     {
-      "label": "Click Here",
+      "label": "Download Status Notice",
       "url": "https://indianrailways.gov.in/"
     }
   ],

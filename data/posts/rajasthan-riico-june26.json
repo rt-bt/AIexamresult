@@ -18,32 +18,25 @@
     "Personal Assistant Grade-II : 19",
     "Draughtsman-cum-Tracer (Civil) : 09",
     "Junior Assistant : 54",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Admit Card : Click Here",
-    "Download Exam Schedule : Click Here",
-    "Apply Online : Click Here",
-    "Revised Post Update : Click Here",
     "Download Notification : English & Hindi",
-    "Post Wise Examination Scheme and Syllabus : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Rajasthan RIICO Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ibpsreg.ibps.in/riicosep25/oecla_jun26/login.php?appid=2599483d1ccf65d6f7f814ab9ce00705"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Schedule",
       "url": "https://riico.rajasthan.gov.in/writereaddata/FilesManagement/PDF/07022026184327PMTime%20Schedule.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/riicosep25/"
     },
     {
-      "label": "Click Here",
+      "label": "Revised Post Update",
       "url": "https://riico.rajasthan.gov.in/writereaddata/FilesManagement/PDF/02192026185933PMenglish1.pdf"
     },
     {
@@ -55,7 +48,7 @@
       "url": "https://riico.rajasthan.gov.in/writereaddata/FilesManagement/PDF/01202026180000PMHindi%20Advertisement.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Post Wise Examination Scheme and Syllabus",
       "url": "https://riico.rajasthan.gov.in/Syllabus.aspx?menu_id=105"
     },
     {

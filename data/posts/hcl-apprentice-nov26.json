@@ -29,25 +29,17 @@
     "Horticulture Assistant : 02",
     "Instrument Mechanic : 10",
     "Solar Technician (Electrician) : 04",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : HCL Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.hindustancopper.com/ITIApplicationmcp/Login/145"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.hindustancopper.com/Upload/Notice/0-639293279747275000-NoticeFILE.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "HCL Official Website",

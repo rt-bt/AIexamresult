@@ -18,12 +18,7 @@
     "Payment Mode : Online via Debit Card / Credit Card / Net Banking / UPI.",
     "Post Name : Eligibility",
     "Airmen (Group Y) Medical Assistant : 12th Passed with Physics, Chemistry, Biology, English (50% Marks) OR Diploma / B.Sc. in Pharmacy (50% Marks),\nOnly Male Candidates are Eligible.",
-    "Exam Result : Download",
-    "Answer Key : Click Here",
-    "Exam City : Click Here",
-    "Apply Online : Click Here",
-    "Notification : Click Here",
-    "Official Website : Click Here"
+    "Exam Result : Download"
   ],
   "applicationFee": [],
   "importantLinks": [
@@ -32,11 +27,11 @@
       "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/97524/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Exam Result",
       "url": "https://iafrecruitment.edcil.co.in/airmen/pdfforms/Advt%20Airmen%20Med%20Asst%2001%20of%202027.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Answer Key",
       "url": "https://iafrecruitment.edcil.co.in/"
     }
   ],

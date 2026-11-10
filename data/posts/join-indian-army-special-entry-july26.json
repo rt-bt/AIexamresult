@@ -13,11 +13,6 @@
     "Post Name : Total Post",
     "NCC Special Entry Scheme 125th Course (SSC NT Men) : 63",
     "Ward of Battle Casualties of Army Personnel : 07",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "PDF Merge, PDF Compress, JPG to PDF and More Tools : Sarkari Result : Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Indian Army Official Website",
     "Post Name : Total Post",
     "NCC Special Entry Scheme 125th Course (SSC NT Men) : 63",
@@ -26,11 +21,11 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://joinindianarmy.nic.in/Default.aspx?id=736&lg=eng&"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/NotificationPDF/NOTIFICATION_FOR_NCC_SPL_ENTRY_125_MEN_COURSE_APR_2027.pdf"
     },
     {

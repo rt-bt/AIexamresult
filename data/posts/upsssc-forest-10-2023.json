@@ -15,68 +15,45 @@
     "Post Name : General",
     "Forest Guard : 333",
     "Wild Life Guard : 08",
-    "Android Apps : Apple IOS Apps",
-    "Download PMT Result : Click Here",
-    "Download PMT Result Notice : Click Here",
-    "Download PMT Admit Card : Click Here",
-    "Download PMT Exam Notice : Click Here",
-    "Download PET Result : Click Here",
-    "Download PET Admit Card : Click Here",
-    "Download PET Admit Card Notice : Click Here",
-    "Download Eligibility Result : Click Here",
-    "How to Check Eligibility Result (Video Hindi) : Click Here",
-    "Download Eligibility Result Cutoff / Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Notification : Click Here",
     "Resume CV Maker, Image Resizer, JPG to PDF Converter, Typing Test Practice, More : Sarkari Tools",
-    "Join Our Telegram Page : Click Here",
     "Official Website : UPSSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download PMT Result",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?Z5ddZ1gkkpIqTPvdbqzu9jOH/evZNFoZru7JtN5xoFM="
     },
     {
-      "label": "Click Here",
+      "label": "Download PMT Result Notice",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?Z5ddZ1gkkpIqTPvdbqzu9jOH/evZNFoZru7JtN5xoFM="
     },
     {
-      "label": "Click Here",
+      "label": "Download PMT Admit Card",
       "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM"
     },
     {
-      "label": "Click Here",
+      "label": "Download PMT Exam Notice",
       "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=INTRIM"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Result",
       "url": "https://upsssc.gov.in/ResultsDire.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Admit Card",
       "url": "https://www.youtube.com/watch?v=CKumXCHWI9A"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Admit Card Notice",
       "url": "https://bit.ly/3pA3Wgj"
     },
     {
-      "label": "Click Here",
+      "label": "Download Eligibility Result",
       "url": "http://164.100.181.233/document/Files/UP005/UploadNotices/2309121723480281_C.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Eligibility Result (Video Hindi)",
       "url": "https://t.me/sarkari"
     },
     {

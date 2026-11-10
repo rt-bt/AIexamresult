@@ -16,12 +16,6 @@
     "Post Name : UR",
     "Computer Operator Grade-A : 05",
     "Assistant Computer Operator : 01",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website",
     "Post Name : UR",
     "Computer Operator Grade-A : 05",
@@ -30,11 +24,11 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsssc.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/uSHOcHZ4cQw"
     }
   ],

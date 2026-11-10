@@ -20,12 +20,6 @@
     "Electrician : 90",
     "Electronics Mechanic : 23",
     "Foundryman : 12",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BHEL Official Website",
     "Post Name : Total Post",
     "Fitter : 278",
@@ -39,20 +33,16 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/j2_aE0bLxDo"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "BHEL Official Website",

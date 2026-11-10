@@ -42,18 +42,9 @@
     "RRB Secunderabad ECOR : 246",
     "RRB Siliuguri NFR : 39",
     "RRB Thiruvanathapuram  SR : 55",
-    "Android Apps : Apple IOS Apps",
-    "Download CBAT Exam City / Admit Card : Click Here",
-    "Download CBT II Result / Score Card : Click Here",
-    "Download CBAT Exam Date Notice : Click Here",
     "Download RRB Prayagraj CBT II Result : Result | Cutoff",
     "Download RRB Mumbai CBT II Result : Result & Cutoff",
     "Download RRB Jammu CBT II Result : Result & Cutoff",
-    "Download CBT II Answer Key : Click Here",
-    "Download CBT II Admit Card : Click Here",
-    "Check CBT II Exam City : Click Here",
-    "Download CBT II Exam Notice : Click Here",
-    "Score Card : Click Here",
     "Download RRB Ajmer Result : Result | Cutoff",
     "Download RRB Malad Result : Result | Cutoff",
     "Download RRB Bhopal Result : Result | Cutoff",
@@ -64,60 +55,38 @@
     "Download RRB Ahmedabad Result : Result | Cutoff",
     "Download RRB Prayagraj Result : Result & Cutoff",
     "Download Vacancy Increase Notice : English | Hindi",
-    "Download Answer Key : Click Here",
-    "How to Check Answer Key (Video Hindi) : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Check Exam City : Click Here",
-    "Download Re Schedule Candidate Exam Notice : Click Here",
-    "Download Revised Exam Notice : Click Here",
-    "Download Exam Notice : Click Here",
-    "For Correction / Edit Form : Click Here",
-    "Apply Online : Click Here",
     "Download Date Extended Notice : English",
     "Download FAQ : English | Hindi",
-    "Download Notification (English) : Click Here",
-    "Download Notification (Hindi) : Click Here",
-    "RRB Photo Resizer, Marriage Bio Data Maker and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Indian Railway Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download CBAT Exam City / Admit Card",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download CBT II Result / Score Card",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download CBAT Exam Date Notice",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download CBT II Answer Key",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download CBT II Admit Card",
       "url": "https://rrb.digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=97789&orgId=33128"
     },
     {
-      "label": "Click Here",
+      "label": "Check CBT II Exam City",
       "url": "https://www.rrbpatna.gov.in/pdf/Notice%20on%20Tentative%20date_CBT-2_English.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download CBT II Exam Notice",
       "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/97789/login.html"
     },
     {
@@ -189,48 +158,44 @@
       "url": "https://rrbbhopal.gov.in/2026/CEN%2001%202025%20Corrigendum%20No%202%20-%20HINDI.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Score Card",
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://youtu.be/uyJyJ-LV8TQ"
     },
     {
-      "label": "Click Here",
+      "label": "How to Check Answer Key (Video Hindi)",
       "url": "https://rrbsecunderabad.gov.in/wp-content/uploads/2026/03/Notice-on-Answer-Key-and-Raising-of-Objection-CEN-No.-01_2025ALP_Hindi_18.03.2026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://rrb.digialm.com//EForms/configuredHtml/33128/97789/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City",
       "url": "https://rrbajmer.gov.in/Upload_PDF/Notice_on_Rescheduled_CBT_Patna_centre_English-639082337162118135.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Schedule Candidate Exam Notice",
       "url": "https://www.rrbsiliguri.gov.in/hindi/downloads/2026_jan/notice_29a.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Revised Exam Notice",
       "url": "https://rrbajmer.gov.in/Upload_PDF/Tentative%20dates_CEN%2001-2025(ALP)-639034683221181908.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://www.rrbapply.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "For Correction / Edit Form",
       "url": "https://www.rrbapply.gov.in/"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "Indian Railway Official Website",

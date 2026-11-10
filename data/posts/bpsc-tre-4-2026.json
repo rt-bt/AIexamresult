@@ -56,20 +56,8 @@
     "Hindi : 11-12",
     "Sanskrit : 11-12",
     "Urdu : 11-12",
-    "Android Apps : Apple IOS Apps",
-    "Apply Online (OTR) : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
     "How to OTR Registration (Video Hindi) : Version I | Version II",
-    "Forget OTR Details : Click Here",
-    "Download Date Extended Notice : Click Here",
-    "Download Vacancy Increase Notice : Click Here",
-    "Download Syllabus (Pre / Mains) : Click Here",
-    "Download Revised Notice Dt 29/09/2026 : Click Here",
-    "Download TRE 4 Detailed Notification : Click Here",
-    "Download Declaration Form for STET 2026 Appearing Candidate : Click Here",
     "Download District Wise Vacancy Details : Class 1-5 | Class 6-8 | Class 9-10 | Class 11-12 | Transgender",
-    "Resume CV Maker, Typing Test, Image Resizer and More : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BPSC Official Website",
     "Subject : Class",
     "General : 1-5",
@@ -116,19 +104,11 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Apply Online (OTR)",
       "url": "https://bpsconline.bihar.gov.in/candidate/login"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/tmCyUR1L3Wc"
     },
     {
@@ -140,19 +120,19 @@
       "url": "https://youtu.be/osB86ktoLxo"
     },
     {
-      "label": "Click Here",
+      "label": "Forget OTR Details",
       "url": "https://bpsconline.bihar.gov.in/candidate/forgotPassword"
     },
     {
-      "label": "Click Here",
+      "label": "Download Date Extended Notice",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Vacancy Increase Notice",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-cum-Corrigendum-152026-School-Teacher-Class-9-10-11-12-remaining-vacancies_BPSC-20260929-qxkdgl.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Syllabus (Pre / Mains)",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-152026-TRE-4.0_BPSC-20260922-dbsf04.pdf"
     },
     {
@@ -174,10 +154,6 @@
     {
       "label": "Transgender",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Districtwise-Vacancies-for-Transgender-Candidates_BPSC-20260922-lpcuw5.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "BPSC Official Website",

@@ -21,26 +21,20 @@
     "Assistant Hydrogeologist, Group ‘B’ : 07",
     "Assistant Chemist, Group ‘B’ : 01",
     "Assistant Geophysicist, Group ‘B’ : 01",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To fill Form (Hindi video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsconline.nic.in/"
     },
     {
-      "label": "Watch Video",
+      "label": "How To fill Form (Hindi video)",
       "url": "https://youtu.be/IF9fcS1zvfg"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.upsc.gov.in/sites/default/files/Notif-CGSPE-2027-Engl-020926.pdf"
     },
     {

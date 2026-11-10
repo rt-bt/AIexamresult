@@ -23,21 +23,16 @@
     "Electrical Branch\n{General Service\n(GS) : 32",
     "Submarine Tech\nElectrical : 08",
     "Naval Constructor : 18",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : Indian Navy Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://www.joinindiannavy.gov.in/en/account/account/state"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.joinindiannavy.gov.in/files/SSC_Notification_for_ADV_Jun_27.pdf"
     },
     {

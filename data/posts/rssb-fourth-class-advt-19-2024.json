@@ -12,27 +12,12 @@
     "Post Name : Area",
     "Fourth Class Employee 2024 : Non TSP",
     "TSP : 5550",
-    "Android Apps : Apple IOS Apps",
     "Download New Revised Result : List 1 | List 2 | List 3 | List 4",
-    "Download New Notice : Click Here",
     "Download Revised Result : List 1 | List 2 | List 3 | List 4",
-    "Download Cutoff : Click Here",
-    "Download OMR Sheet : Click Here",
-    "Download OMR Sheet Notice : Click Here",
-    "Apply Online (Through OTR) : Click Here",
-    "Download Revised Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Download Vacancy Increase Notice : Click Here",
-    "Download Syllabus : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RSSB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "List 1",
       "url": "https://rssb.rajasthan.gov.in/storage/news_item/1782727042.pdf"
@@ -50,7 +35,7 @@
       "url": "https://rssb.rajasthan.gov.in/storage/news_item/1782727122.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download New Notice",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac"
     },
     {
@@ -70,19 +55,19 @@
       "url": "https://rssb.rajasthan.gov.in/storage/result_item/1770384776.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Cutoff",
       "url": "https://rssb.rajasthan.gov.in/storage/result_item/1770384750.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download OMR Sheet",
       "url": "https://rssbasonline.com/"
     },
     {
-      "label": "Click Here",
+      "label": "Download OMR Sheet Notice",
       "url": "https://rssb.rajasthan.gov.in/storage/news_item/1770269658.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online (Through OTR)",
       "url": "https://sso.rajasthan.gov.in/signin"
     },
     {

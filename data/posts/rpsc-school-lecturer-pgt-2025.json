@@ -23,7 +23,6 @@
     "Commerce : 430",
     "Music : 07",
     "Coach (Athletics / Baseball / Volleyball / Handball / Kabaddi / Table Tennis) : 08",
-    "Android Apps : Apple IOS Apps",
     "Download Result (Dt 01/09/2026) : Music | Punjabi | Home Science",
     "Download Result (Dt 01/09/2026) : Public Administration",
     "Download Result Dt 01/09/2026) : Biology",
@@ -32,23 +31,11 @@
     "Download Result (Dt 18/08/2026) : Geography | Physics",
     "Download Result (Dt 17/08/2026) : Political Science",
     "Download Result (DT 10/08/2026) : English | Commerce",
-    "Download Result (Hindi) : Click Here",
     "Download Admit Card : Server I | Server II",
-    "Download Admit Card Notice : Click Here",
-    "Download Subject Wise Exam Schedule : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Download Eligibility Notice : Click Here",
-    "Remove Background, JPG to PDF, Compress PDF, PDF Joiner, Typing Test, Image Resizer and More : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : RPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Music",
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/F75E70BBF5FF4A8A9C738C26161A03C3.pdf"
@@ -102,7 +89,7 @@
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/28BC83274E5A4F84BC7706F46495EE7C.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result (Hindi)",
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/4859FAB1C92E4AF9AFBEEFED59242904.pdf"
     },
     {
@@ -114,19 +101,19 @@
       "url": "https://sso.rajasthan.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/1848231C-AA7C-46BB-A2DA-85974E0DBB6B.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Subject Wise Exam Schedule",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/D14A1D81-0BEE-4E23-8357-D3B07DAA4586.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/9C26ACB4C6014924AF100B4D7FE67C27.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/A07086BF0C704288A8C21D660D3D7781.pdf"
     },
     {

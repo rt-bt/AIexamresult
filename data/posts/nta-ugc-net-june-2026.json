@@ -53,34 +53,8 @@
     "41 : Law",
     "42 : Library and Information Science",
     "43 : Linguistics",
-    "Android Apps : Apple IOS Apps",
-    "Download E Certificate : Click Here",
-    "Download Re Exam Result : Click Here",
-    "Download Re Exam Notice : Click Here",
-    "Download Re Exam Answer Key : Click Here",
-    "Download Re Exam Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Admit Card Notice : Click Here",
-    "Check Re Exam City Details : Click Here",
-    "Download Re Exam City Notice : Click Here",
     "Download Result : Server I | Server II",
-    "How To Check Result (Video Hindi) : Watch Video",
-    "Download Cutoff : Click Here",
-    "Download Final Answer Key : Click Here",
-    "Download Result Notice : Click Here",
-    "Check NTA Result Tweet : Click Here",
-    "Download Re-Exam Notice : Click Here",
     "Download Answer Key : Answer Key | Notice",
-    "Download Admit Card : Click Here",
-    "Download Admit Card Notice : Click Here",
-    "Check Exam City Details : Click Here",
-    "Download Subject Wise Exam Schedule : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "Download Date Extended Notice : Click Here",
-    "Download Notification : Click Here",
-    "Join Our Sarkari Result Channel : Telegram | WhatsApp",
-    "Remove Photo Background, PDF Merge, PDF Split, PDF Compress, Resume : Sarkari Result Tools",
     "Official Website : UGC NET Official Website"
   ],
   "applicationFee": [],
@@ -90,47 +64,39 @@
       "url": "https://nta.ac.in/"
     },
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download E Certificate",
       "url": "https://examinationservices.nic.in/examSys26Part2/DownloadAdmitCard/LoginPwdCertificate.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9Djgija2T1vzGc16BomrI4u26"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Exam Result",
       "url": "https://cnr.nic.in/Results26/Score/Login?enc=LH/Iqy2lIvm6yfwjd7BOsNPROEv0WO16vwSfOqO4R9E="
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Exam Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/09/202609171984449363.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Exam Answer Key",
       "url": "https://examinationservices.nic.in/ExamSys26Part2/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9Djgija2T1vzGc16BomrI4u26"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Exam Answer Key Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/09/202609101788985717.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://examinationservices.nic.in/AdmitCardService/Admitcard/Login?enc=LH/Iqy2lIvm6yfwjd7BOsNPROEv0WO16vwSfOqO4R9E="
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/09/202609041872400707.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Check Re Exam City Details",
       "url": "https://examinationservices.nic.in/AdmitCard/AuthForAdvanceCity/Login?enc=DJ8reokIYhe/x0Hlb6GKa1WP/TikfUVRt32lPwUBK3s="
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Exam City Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/09/202609011468275818.pdf"
     },
     {
@@ -142,27 +108,27 @@
       "url": "https://cnr.nic.in/Results26/Score/Login?apprefno=101052611"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Check Result (Video Hindi)",
       "url": "https://youtu.be/a3NLDIzqcns"
     },
     {
-      "label": "Click Here",
+      "label": "Download Cutoff",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/08/2026082829087103.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Final Answer Key",
       "url": "https://examinationservices.nic.in/ExamSys26Part2/Root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9Djgija2T1vzGc16BomrI4u26"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/08/20260828605740344.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Check NTA Result Tweet",
       "url": "https://x.com/NTA_Exams/status/2092512624378511849?s=20"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re-Exam Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/08/202608161987098773.pdf"
     },
     {
@@ -174,40 +140,36 @@
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/08/202608162029949287.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://examinationservices.nic.in/AdmitCardService/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsNPROEv0WO16vwSfOqO4R9E="
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/06/202606172040939335.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://examinationservices.nic.in/AdmitCard/AuthForAdvanceCity/Login?enc=DJ8reokIYhe/x0Hlb6GKa1WP/TikfUVRt32lPwUBK3s="
     },
     {
-      "label": "Click Here",
+      "label": "Download Subject Wise Exam Schedule",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/06/202606061809556710.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://examinationservices.nic.in/ExamSys26Part2/Root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9Djgija2T1vzGc16BomrI4u26"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "https://tinyurl.com/2zveynm8"
     },
     {
-      "label": "Click Here",
+      "label": "Download Date Extended Notice",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/05/202605231648511527.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/04/202604291863555100.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UGC NET Official Website",

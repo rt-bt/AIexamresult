@@ -16,26 +16,20 @@
     "Senior Manager : 22",
     "Manager / Law Officer / Fire Officer / Security Officer : 51",
     "Officer / Civil Engineer : 13",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Download Post Wise Eligibility : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BOI Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/boiaug26/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://bankofindia.bank.in/documents/20121/28761619/FINAL_NOTICE_SPECIALIST_OFFICER-01082026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Post Wise Eligibility",
       "url": "https://bankofindia.bank.in/documents/20121/28761619/FINAL_ANNEXURE_I.pdf"
     },
     {

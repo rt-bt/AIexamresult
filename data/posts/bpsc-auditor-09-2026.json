@@ -14,22 +14,12 @@
     "Exam Name : UR",
     "A : Auditor under Panchayati Raj Dept., Govt. of Bihar. : 18",
     "B : Auditor under Panchayati Raj Dept., Govt. of Bihar. : 40",
-    "Android Apps : Apple IOS Apps",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "SR PDF Portal and Remove Background : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BPSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://bpsconline.bihar.gov.in/candidate/login"
     },
     {

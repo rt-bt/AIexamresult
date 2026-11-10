@@ -27,48 +27,25 @@
     "Height : 168 CMS",
     "Chest : 81-86 CMS",
     "Minimum Weight : NA",
-    "Android Apps : Apple IOS Apps",
     "Download Admit Card : Link will be Activate Soon",
-    "Download Exam City / Admit Card Notice : Click Here",
-    "Download Re Exam Date : Click Here",
     "Download Final Result : List 1 | List 2 | List 3",
-    "Download Interview Letter : Click Here",
-    "Download Interview Notice : Click Here",
-    "Download PET Result : Click Here",
-    "Download Pre Exam Marks : Click Here",
-    "Download PET Admit Card : Click Here",
-    "Download PET Exam Notice : Click Here",
-    "Download Result : Click Here",
     "Download Master Answer Key (GK & GS) : 13/09/2021 | 14/09/2021 | 15/09/2021",
     "Download Master Question Paper (GK & GS) : 13/09/2021 | 14/09/2021 | 15/09/2021",
     "Download Master Answer Key (Hindi) : 13/09/2021 | 14/09/2021 | 15/09/2021",
-    "Download Master Question Paper (Hindi) : 13/09/2021 | 14/09/2021 | 15/09/2021",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "How to Create SSO ID (Video Hindi) : Click Here",
-    "Download Re Open Notice : Click Here",
-    "Download Notification : Click Here",
-    "Official Website : Click Here"
+    "Download Master Question Paper (Hindi) : 13/09/2021 | 14/09/2021 | 15/09/2021"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Link will be Activate Soon",
       "url": "https://sso.rajasthan.gov.in/signin"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/5BB83B75-B459-4CD6-80B6-CCBDEC5F79FD.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City / Admit Card Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/B114D828-B68D-4618-8DB9-C2F99483F813.pdf"
     },
     {
@@ -84,23 +61,23 @@
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/D5D17B8970384A85BB2D46D6987F8F5C.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Re Exam Date",
       "url": "https://rpsc.rajasthan.gov.in/intsearch?Pie=SUB_INSPECTOR_COMB_COMP_EXAM_2021_12012023"
     },
     {
-      "label": "Click Here",
+      "label": "Download Interview Letter",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/B10A9DE8-00F9-4EC7-9E73-A7CCB7D68306.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Interview Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/FAC889AD7D9D4E09A4367898DFDC144B.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Result",
       "url": "https://rpsc.rajasthan.gov.in/resultsearch?Frm=TYPE2C&Pie=SI_2021_09022022"
     },
     {
-      "label": "Click Here",
+      "label": "Download Pre Exam Marks",
       "url": "https://rpsc.rajasthan.gov.in/Static/Result/A7F9218B917545D7991981F6F17183DB.pdf"
     },
     {
@@ -148,23 +125,23 @@
       "url": "https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/4E8FBB5C-4216-4C15-9B42-CD28BBD7119F.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Admit Card",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/8EA7E617-BB87-45D2-9AA8-06CD84150B71.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Exam Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/F6BFD574-7993-4BAD-A030-650CBBFB9A19.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/E62F15BD-9907-429C-9D3B-C6B1A13E1240.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/7107054E6CEB463D854E675DFDAACF82.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://rpsc.rajasthan.gov.in/news"
     }
   ],

@@ -16,12 +16,6 @@
     "Post Name : UR",
     "Regional Youth Welfare and Provincial Development Team Officer : 92",
     "Physical Training Instructor : 09",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website",
     "Post Name : UR",
     "Regional Youth Welfare and Provincial Development Team Officer : 92",
@@ -30,16 +24,12 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsssc.gov.in/AllNotifications.aspx"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/X-yJCGhW8ig"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPSSSC Official Website",

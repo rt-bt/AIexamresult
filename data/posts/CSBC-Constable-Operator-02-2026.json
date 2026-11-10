@@ -19,45 +19,32 @@
     "Running : 1.6 Km in 6 Minutes",
     "Gola Fek : 16 Pond Gola Through 16 Feet",
     "Long Jump : 4 Feet",
-    "Android Apps : Apple IOS Apps",
-    "Download Admit Card : Click Here",
-    "Download Exam City : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "Download Notification : Click Here",
-    "PDF Portal by Sarkari Result : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : CSBC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://apply-csbc.com/csbc_2_2026_weadmitcards/searchApplication"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City",
       "url": "https://apply-csbc.com/csbc_2_2026_weadmitcards/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2026-e-AdmitCard&Exam-20-05-2026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://apply-csbc.com/csbc_ct_operator_2_26_final/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "https://tinyurl.com/2zbp7bhc"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://csbc.bihar.gov.in/Advt/Advt-02-2026-Constable(Operator).pdf"
     },
     {

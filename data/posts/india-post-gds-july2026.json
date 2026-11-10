@@ -35,22 +35,13 @@
     "Gujarat : Gujarati",
     "West Bengal : Bengali / Hindi / English / Nepali /",
     "Andhra Pradesh : Telugu",
-    "Android Apps : Apple IOS Apps",
     "Apply Online : Registration | Login",
     "How To Fill Form (Hindi Video) Part II : Version-1 | Version-2",
     "How to Registration (Video Hindi) Part I : Version 1 | Version 2",
-    "Download Notification : Click Here",
-    "Download Circle Wise Vacancy Details : Click Here",
-    "For District Wise Vacancy Details : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "GDS Official Website : India Post GDS Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
     {
       "label": "Registration",
       "url": "https://app.indiapost.gov.in/gdscandidate/registration"
@@ -76,15 +67,15 @@
       "url": "https://youtu.be/8uwxPv1F2-Y"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://indiapost.gov.in/gdsonlineengagement/pdf/descriptive-notification.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Circle Wise Vacancy Details",
       "url": "https://indiapost.gov.in/gdsonlineengagement/pdf/Annexure-Ia.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "For District Wise Vacancy Details",
       "url": "https://indiapost.gov.in/gdsonlineengagement"
     }
   ],

@@ -12,26 +12,12 @@
     "Post Name : Total Post",
     "Assistant Sub Inspector ASI Computers : 14",
     "Head Constable Computers : 75",
-    "Android Apps : Apple IOS Apps",
-    "Download Practical Exam Admit Card : Click Here",
-    "Download PPT Result : Head Constable Computer | ASI Computer",
-    "Download First Phase Result : Click Here",
-    "Download Answer Key : Click Here",
-    "Download Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tool Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Download PPT Result : Head Constable Computer | ASI Computer"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Practical Exam Admit Card",
       "url": "https://esb.mp.gov.in/tacs/tac_2026/ASI_Computer_TAC26/Practical_Exam/default_tac.htm"
     },
     {
@@ -43,27 +29,27 @@
       "url": "https://esb.mp.gov.in/results/RESULT_26/ASI_HC_Computer_RES26/SECOND_PHASE/ASI_Computer_2026_PPT_status_23072026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download First Phase Result",
       "url": "https://esb.mp.gov.in/results/RESULT_26/ASI_HC_Computer_RES26/default_Results.htm"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://asicompandhccomp.cbtexam.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://esb.mp.gov.in/tacs/tac_2026/ASI_Computer_TAC26/default_tac.htm"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/ASI_computer_2026_RooleBook.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Official Website",
       "url": "https://esb.mp.gov.in/e_default.html"
     }
   ],
@@ -114,6 +100,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The last date to submit online application for MPESB MP Police Assistant Sub Inspector ASI (Computer) and Head Constable Computer Recruitment 2026 Practical Exam PET Admit Card is Important Dates\n\nApplication Begin : 05/02/2026\nLast Date for Apply Online :19/02/2026\nLast Date Pay Exam Fee :19/02/2026\nForm Correction Last Date :24/02/2026\nExam Start :24 March 2026\nAdmit Card Available : 18/03/2026\n\nAnswer Key Available : 26/03/2026\n\nResult Available : 08/05/2026\n\nPPT Result Available : 23/07/2026\nPractical Admit card : 09/09/2026 : Application Fee\n\nGeneral / Other State : 560/-\nOBC / SC / ST : 310/-\nPortal Charges : 60/- (Include in this Fees)\nPay the Examination Fee Through Cast at E Challan or Debit Card, Credit Card, Net Banking , MP Kiosk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is the official website for MPESB MP Police Assistant Sub Inspector ASI (Computer) and Head Constable Computer Recruitment 2026 Practical Exam PET Admit Card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The official website link is https://esb.mp.gov.in/e_default.html. You can also access direct application links in the Important Links table on this page."
             }
           },
           {

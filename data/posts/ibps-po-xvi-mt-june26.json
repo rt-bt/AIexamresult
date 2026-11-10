@@ -24,19 +24,6 @@
     "Indian Overseas Bank IOB : 223",
     "Punjab National Bank PNB : 204",
     "Punjab & Sindh Bank : 62",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Mains Admit Card : Click Here",
-    "Download Pre Score Card : Click Here",
-    "Download Pre Exam Result : Click Here",
-    "Download Pre Admit Card : Click Here",
-    "Download PET Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "Correction Form Notice : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "Vacancy Increase Notice : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : IBPS Official Website",
     "Bank Name : UR",
     "Bank of Baroda BOB : 770",
@@ -52,48 +39,44 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Mains Admit Card",
       "url": "https://ibpsreg.ibps.in/crppoxvijun26/oecla_sep26/login.php?appid=023fe6088511ecf7b15bbcb47f6a855a"
     },
     {
-      "label": "Click Here",
+      "label": "Download Pre Score Card",
       "url": "https://ibpsreg.ibps.in/crppoxvijun26/scdw_sept26/login.php?appid=d10f172ef5fa610ffe0ab2829f03de01"
     },
     {
-      "label": "Click Here",
+      "label": "Download Pre Exam Result",
       "url": "https://ibpsreg.ibps.in/crppoxvijun26/restza_sep26/login.php?appid=c60e35e0968181af45992cb962f15189"
     },
     {
-      "label": "Click Here",
+      "label": "Download Pre Admit Card",
       "url": "https://ibpsreg.ibps.in/crppoxvijun26/oecla_aug26/login.php?appid=a4fe64b0f7c33f95f3c4d31e06680eaf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PET Admit Card",
       "url": "https://ibpsonline.ibps.in/crppoxvipet/login.php?appid=66f2b7db8e6b1a9655c3c924093e384b"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/crppoxvijun26/index.php"
     },
     {
-      "label": "Click Here",
+      "label": "Correction Form Notice",
       "url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_28.07.26.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "https://www.youtube.com/watch?v=8ollG1i6MCQ"
     },
     {
-      "label": "Click Here",
+      "label": "Vacancy Increase Notice",
       "url": "https://www.ibps.in/wp-content/uploads/CRP_PO_XVI_ANNEXURE-I_updated_20.07.2026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "IBPS Official Website",

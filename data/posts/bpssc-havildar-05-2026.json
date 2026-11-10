@@ -14,50 +14,36 @@
     "Havildar Instructor Advt No 06/2026 : 122",
     "Post Name : UR",
     "Havildar Instructor : 48",
-    "Android Apps : Apple IOS Apps",
-    "Download Exam Postponed Notice (Advt. No. 06/2026) : Click Here",
-    "Download Admit Card (Advt. No.06/2026) : Click Here",
-    "Download Admit Card (Advt No 05/2026) : Click Here",
-    "Download Rejection List Advt No 06/2026 : Click Here",
-    "Download Exam Date/Admit Card Advt No 05/2026 : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "JPG to PDF, Remove Background, PDF Compress, Resume CV Maker, Typing Test, Image Resizer and More : Click Here",
-    "Join Our Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BPSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Exam Postponed Notice (Advt. No. 06/2026)",
       "url": "https://bpssc.bihar.gov.in/Notices/Notice%20for%20cancellation%20of%20exam.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card (Advt. No.06/2026)",
       "url": "https://apply-bpssc.com/bpssc_6_2026_weadmitcards_v2/searchApplication"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card (Advt No 05/2026)",
       "url": "https://apply-bpssc.com/bpssc_5_2026_weadmitcards_v1/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Download Rejection List Advt No 06/2026",
       "url": "https://bpssc.bihar.gov.in/Notices/bpssc_06_2026_rejection_list%20(1).pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Date/Admit Card Advt No 05/2026",
       "url": "https://bpssc.bihar.gov.in/Notices/Notice%20E-Admit%20Card%20on%20website%204.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://apply-bpssc.com/bpssc_havr_clerk_5_26_v1/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://bpssc.bihar.gov.in/Notices/Advt.%20no.-05-2026.pdf"
     },
     {

@@ -21,40 +21,28 @@
     "High Jump : 4 Feet",
     "Long Jump : 12 Feet",
     "Gola Fek : 16 Pound Through 16 Feet",
-    "Android Apps : Apple IOS Apps",
-    "Download Admit Card : Click Here",
-    "Download Center List : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Resume CV Maker, Typing Test, Image Resizer and More : Click Here",
-    "Join Our Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : BPSSC Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://apply-bpssc.com/bpssc_3_2026_weadmitcards/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Download Center List",
       "url": "https://bpssc.bihar.gov.in/Notices/PER/bpssc_03_2026_prelims_centre_list.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://bpssc.bihar.gov.in/Notices/PER/E-admit%20card%20on%20website.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://apply-bpssc.com/bpssc_si_proh_3_26_v1/applicationIndex"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://bpssc.bihar.gov.in/Notices/PER/03-2026.pdf"
     },
     {

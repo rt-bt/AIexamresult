@@ -18,29 +18,13 @@
     "Rajasthan State Agricultural Marketing Board : Junior Assistant",
     "Rajasthan State Pollution Control Board : Junior Assistant",
     "Board of Secondary Education Rajasthan : Clerk Grade – II",
-    "Android Apps : Apple IOS Apps",
     "Download Result : Non TSP | TSP | Cutoff",
-    "Download Primary Answer Key : Click Here",
-    "Download Admit Card : Server 1 | Server 2",
-    "Download Exam Schedule : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tool Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Download Admit Card : Server 1 | Server 2"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Android Apps",
-      "url": "https://play.google.com/store/apps/details?id=com.app.app14f269771c01"
-    },
-    {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Primary Answer Key",
       "url": "https://rssb.rajasthan.gov.in/answerkeys"
     },
     {
@@ -52,19 +36,15 @@
       "url": "https://sso.rajasthan.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Schedule",
       "url": "https://sso.rajasthan.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1768228435.pdf"
     },
     {
-      "label": "WhatsApp",
-      "url": "https://www.whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://rssb.rajasthan.gov.in/"
     }
   ],

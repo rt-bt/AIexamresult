@@ -48,85 +48,60 @@
     "Lecturer Footwear Technology : 02",
     "Lecturer Chemical Rubber And Plastic : 01",
     "Workshop Superintendent : 04",
-    "Android Apps : Apple IOS Apps",
-    "Download Final Result : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Exam Notice : Click Here",
-    "Download Result : Click Here",
-    "Download Lecturer Mechanical Engineering Result : Click Here",
-    "Download Lecturer Civil Engineering Final Result : Click Here",
-    "Download Result Dt 30/04/2022 : Click Here",
-    "Download Lecturer English Final Result : Click Here",
-    "Download Result Dt 30/04/2022 : Click Here",
-    "Download Result : Click Here",
-    "Download New Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "How to Fill Form (Video Hindi) : Click Here",
-    "Pay Exam Fee : Click Here",
-    "Submit Final Form : Click Here",
-    "Update / Edit Form Details : Click Here",
-    "Download Syllabus : Click Here",
-    "Join Our Telegram Page : Click Here",
-    "Download Notification : English | Hindi",
-    "Download Short Notification : Click Here",
-    "Official Website : Click Here"
+    "Download Notification : English | Hindi"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download Final Result",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnjkwBgn49V9ZV5Mjb7m4MT"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Notice",
       "url": "https://uppsc.up.nic.in/View_Notices.aspx?ID=news&N=2204"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://uppsc.up.nic.in/View_Notices.aspx?ID=news&N=2177"
     },
     {
-      "label": "Click Here",
+      "label": "Download Lecturer Mechanical Engineering Result",
       "url": "https://uppsc.up.nic.in/View_Notices.aspx?ID=news&N=2174"
     },
     {
-      "label": "Click Here",
+      "label": "Download Lecturer Civil Engineering Final Result",
       "url": "https://uppsc.up.nic.in/View_Notices.aspx?ID=news&N=2175"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result Dt 30/04/2022",
       "url": "https://uppsc.up.nic.in/View_Notices.aspx?ID=news&N=2148"
     },
     {
-      "label": "Click Here",
+      "label": "Download Lecturer English Final Result",
       "url": "https://uppsc.up.nic.in/View_Notices.aspx?ID=news&N=2032"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result Dt 30/04/2022",
       "url": "https://bit.ly/2VMuSeq"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://bit.ly/3zedQmQ"
     },
     {
-      "label": "Click Here",
+      "label": "Download New Exam Notice",
       "url": "https://bit.ly/3AhFnWa"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://bit.ly/3CgnHdQ"
     },
     {
-      "label": "Click Here",
+      "label": "How to Fill Form (Video Hindi)",
       "url": "http://uppsc.up.nic.in/CandidateHomePage.html"
     }
   ],

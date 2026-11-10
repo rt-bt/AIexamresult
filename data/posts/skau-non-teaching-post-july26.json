@@ -13,37 +13,25 @@
     "Staff Nurse : 25",
     "Ayurvedic Pharmacist : 06",
     "Clerk : 29",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Admit Card : Click Here",
-    "Download Exam Date : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Download Syllabus : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : SKAU Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://skau.eapplynow.com/Pages/AdmitCard01Login7.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam Date",
       "url": "https://skau.eapplynow.com/"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://recruitment.skau.ac.in/nonteaching/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://skau.ac.in/downloads/files/n6a689841e4009.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "SKAU Official Website",

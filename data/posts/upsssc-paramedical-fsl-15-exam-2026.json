@@ -20,22 +20,6 @@
     "Scientific Assistant (Special / Backlog) : 00",
     "Lab Assistant (Laboratory Assistant) : 23",
     "Lab Assistant (Special / Backlog) : 00",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Answer Key : Click Here",
-    "Download Admit Card : Click Here",
-    "Download Admit Card Notice : Click Here",
-    "Check Exam City Details : Click Here",
-    "Download Exam City Notice : Click Here",
-    "Mains Exam fee Payment : Click Here",
-    "Mains Exam Fee Payment Notice : Click Here",
-    "Check Eligibility Result : Click Here",
-    "How To Check Result (Hindi Video) : Watch Video",
-    "Download Cutoff / Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPSSSC Official Website",
     "Post Name : UR",
     "Scientific Assistant : 54",
@@ -46,56 +30,52 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://drive.google.com/file/d/1e7Wvl3LI3rnwaQ-FnnZYGhQke1-yLTfj/view"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card Notice",
       "url": "https://upsssc.gov.in/ViewPdf.aspx?sW91nE7NciLdHO1e8e0+/nDq8f/eUYUtQ+d+3wwM2mw="
     },
     {
-      "label": "Click Here",
+      "label": "Check Exam City Details",
       "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac"
     },
     {
-      "label": "Click Here",
+      "label": "Download Exam City Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?hTQ3HtYzRoAXcLKXigQshpe+JSHFh0P80LE4P6PJyFU="
     },
     {
-      "label": "Click Here",
+      "label": "Mains Exam fee Payment",
       "url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA=="
     },
     {
-      "label": "Click Here",
+      "label": "Mains Exam Fee Payment Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?17MVP3qHqPa2zK54rFW6iYJ71f110lpwz35KtSs7rEA="
     },
     {
-      "label": "Click Here",
+      "label": "Check Eligibility Result",
       "url": "https://upsssc.gov.in/ResultsDire.aspx"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Check Result (Hindi Video)",
       "url": "https://youtu.be/TUZ53m6pnDQ"
     },
     {
-      "label": "Click Here",
+      "label": "Download Cutoff / Notice",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?NKFfTFmNU3ZHZ3R1KfIRihXMNTJdQefIgydMRHLRTKw="
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsssc.gov.in//AllNotifications.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Syllabus",
       "url": "https://upsssc.gov.in//ViewPdf.aspx?omt6wajWeQ/wMLs6acTFSsdT5ApHGahB+4GmYQbMxzY="
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPSSSC Official Website",

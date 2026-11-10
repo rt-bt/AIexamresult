@@ -21,46 +21,33 @@
     "Junior Accountant : 02",
     "Stenographer : 04",
     "Junior Assistant : 20",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Apply Online : Click Here",
-    "Download Date Change Notice : Click Here",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : NBE Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://cdn3.digialm.com/EForms/configuredHtml/1815/101418/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://natboard.edu.in/viewNotice.php?NBE=SE44bEQ1NkExaGdCcDRvL3pRYk0zUT09"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://cdn3.digialm.com/EForms/configuredHtml/1815/101418/login.html"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://cdn3.digialm.com/EForms/configuredHtml/1815/101418/Index.html"
     },
     {
-      "label": "Click Here",
+      "label": "Download Date Change Notice",
       "url": "https://natboard.edu.in/viewNotice.php?NBE=ZER5enVkM21qWUFhL05iNmFRdXdHQT09"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://natboard.edu.in/viewNotice.php?NBE=UGRseW1ZVldCdUcxbmZZWWg1ZFMxdz09"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "NBE Official Website",

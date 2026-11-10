@@ -25,10 +25,6 @@
     "Ancient Indian History and Archaeology : 015",
     "Mathematics : 016",
     "Zoology : 017",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "Download Information Brochure : Click Here",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : UPRTOU Official Website",
     "Subjects : Sub.code",
     "Computer Science : 001",
@@ -47,16 +43,12 @@
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://uprtouphd.co.in/api/phdentrance/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Information Brochure",
       "url": "https://uprtouphd.co.in/api/phdentrance/phd_Info_brochure_2026-27.pdf"
-    },
-    {
-      "label": "WhatsApp",
-      "url": "https://whatsapp.com/channel/0029Va5IElwBlHpVBd6i5a18"
     },
     {
       "label": "UPRTOU Official Website",

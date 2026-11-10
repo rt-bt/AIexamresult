@@ -21,28 +21,24 @@
     "Minimum Age : 21",
     "Maximum Age : 32",
     "Post Name : Total",
-    "Indian Forest Service (IFS) : 80",
-    "Prelims Exam Result : Click Here",
-    "Apply Online : Click Here",
-    "Notification : Click Here",
-    "Official Website : Click Here"
+    "Indian Forest Service (IFS) : 80"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Prelims Exam Result",
       "url": "https://www.upsc.gov.in/sites/default/files/WR-IFoSP-2026-RollList-Engl-150626.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://upsconline.nic.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Notification",
       "url": "https://upsc.gov.in/sites/default/files/Notif-IFSP-26-Engl-040226.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Official Website",
       "url": "https://upsc.gov.in/"
     }
   ],
@@ -91,6 +87,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The last date to submit online application for All India Exam Result UPSC Forest Service Exam 2026, Prelims Exam Result - All India Exam Result is Online."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is the official website for All India Exam Result UPSC Forest Service Exam 2026, Prelims Exam Result - All India Exam Result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The official website link is https://upsc.gov.in/. You can also access direct application links in the Important Links table on this page."
             }
           },
           {

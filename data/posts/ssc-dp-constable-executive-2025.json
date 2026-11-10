@@ -13,53 +13,29 @@
     "Delhi Police Constable (Executive) : 7565 Post",
     "Post Name : General",
     "Delhi Police Constable Executive : 3174",
-    "Android Apps : Apple IOS Apps",
-    "Download PE&MT Admit Card : Click Here",
-    "Download PE&MT Admit Card Notice : Click Here",
-    "Download PE&MT Exam Notice : Click Here",
-    "Download Marks : Click Here",
-    "Download Final Answer Key : Click Here",
-    "Download Final Answer Key with Marks Notice : Click Here",
     "Download Result : List 1 | List 2 | List 3",
-    "Download Cutoff / Notice : Click Here",
-    "Download Revised Vacancy Details : Click Here",
-    "Download Result : Link will be Activate Soon",
-    "Download Answer Key : Click Here",
-    "Download Answer Key Notice : Click Here",
-    "Download Admit Card : Click Here",
-    "Self Slot Booking : Click Here",
-    "Download Syllabus : Click Here",
-    "Download Exam Notice : Click Here",
-    "Apply Online : Click Here",
-    "Download Notification : Click Here",
-    "Sarkari Result PDF Tools Portal | Remove Background : Sarkari Result Portal",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
-    "Official Website : Click Here"
+    "Download Result : Link will be Activate Soon"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Apple IOS Apps",
-      "url": "https://itunes.apple.com/us/app/sarkari-result/id1051363935?ls=1&mt=8"
-    },
-    {
-      "label": "Click Here",
+      "label": "Download PE&MT Admit Card",
       "url": "https://sscnr.nic.in/newlook/DPCE_Admit_Card/DPCE_Admit_Card.HTML"
     },
     {
-      "label": "Click Here",
+      "label": "Download PE&MT Admit Card Notice",
       "url": "https://delhipolice.gov.in/RecruitmentFile/16902_Notice%20for%20fresh%20admit%20card%20DP%20Website.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download PE&MT Exam Notice",
       "url": "https://ssc.gov.in/login"
     },
     {
-      "label": "Click Here",
+      "label": "Download Marks",
       "url": "https://sscexams.cbexams.com/DPCExecutivep2025EFinalkeydjfdlandingpage/loginnew.aspx"
     },
     {
-      "label": "Click Here",
+      "label": "Download Final Answer Key",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Final_Answer_Keys_CBE_Executive_2025..pdf"
     },
     {
@@ -75,31 +51,31 @@
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_III_ROL_CAN_19062026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Final Answer Key with Marks Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_dpce_19062026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Cutoff / Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice1_25022026.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Revised Vacancy Details",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Write_up_Tentative_Answer_Keys_DP_Executive_2025.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Result",
       "url": "https://ssc.gov.in/"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key",
       "url": "https://tinyurl.com/4sjwt76m"
     },
     {
-      "label": "Click Here",
+      "label": "Download Answer Key Notice",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_28112025.pdf"
     },
     {
-      "label": "Click Here",
+      "label": "Download Admit Card",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_DPCE_2025.pdf"
     }
   ],

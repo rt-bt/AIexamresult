@@ -13,26 +13,20 @@
     "Security Guard : 25",
     "Post Name : UR",
     "Security Guard : 12",
-    "Sarkari Result Android App : Sarkari Result Apple IOS App",
-    "Apply Online : Click Here",
-    "How To Fill Form (Hindi Video) : Watch Video",
-    "Download Notification : Click Here",
-    "Signature Resizer, PDF Compress, Age Calculator and More Tools : Sarkari Result Tools",
-    "Join Sarkari Result Channel : Telegram | WhatsApp",
     "Official Website : IOB Official Website"
   ],
   "applicationFee": [],
   "importantLinks": [
     {
-      "label": "Click Here",
+      "label": "Apply Online",
       "url": "https://ibpsreg.ibps.in/iobsgaug26/"
     },
     {
-      "label": "Watch Video",
+      "label": "How To Fill Form (Hindi Video)",
       "url": "https://youtu.be/v52ar8_6ftg"
     },
     {
-      "label": "Click Here",
+      "label": "Download Notification",
       "url": "https://www.iob.bank.in/documents/d/guest/recruitment-of-security-guards_advertisement"
     },
     {
