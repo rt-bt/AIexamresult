@@ -35,6 +35,14 @@ function saveData(data) {
   writeFileSync(JSON_FILE, json, "utf8");
 }
 
+function safeWriteFileSync(filePath, content) {
+  try {
+    writeFileSync(filePath, content, "utf8");
+  } catch (err) {
+    console.warn(`Warning: Could not write ${filePath}:`, err.message);
+  }
+}
+
 function sanitizeSlug(s) {
   return s.replace(/[<>:"/\\|?*]+/g, "-").replace(/-+/g, "-").replace(/^-+|-+$/g, "") || "post";
 }
@@ -243,7 +251,7 @@ async function main() {
             publishedDate,
             publishedAt,
           };
-          writeFileSync(filePath, JSON.stringify(post, null, 2), "utf8");
+          safeWriteFileSync(filePath, JSON.stringify(post, null, 2));
           detailCount++;
         }
       }
